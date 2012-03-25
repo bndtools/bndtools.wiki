@@ -6,10 +6,15 @@ Many of us need to wrap bundles so that we can use them. The following is a shor
 * Create a new bundle descriptor with a -classpath entry (File/New/Bundle Descriptor), for example:
 
 `-classpath: jar/htmlcleaner-2.2.jar, jar/htmlcleaner-2.2-src.zip`
+
 `Export-Package: org.htmlcleaner.*;version=1.0`
+
 `Import-Package: org.apache.tools.ant;resolution:=optional,\`
+
 `org.jdom;resolution:=optional,\`
+
 `*`
+
 `Bundle-Version: 2.2.1`
 
 After saving this file, look in the generated directory, voila, there is your bundle! You can reuse the same project for any number of bundles you want to wrap.
