@@ -1,6 +1,5 @@
 
 
-
  * The ```runrequires``` syntax has changed.
    Before:
    ```
@@ -11,4 +10,4 @@
    ```
    -runrequires: osgi.identity;filter:='(osgi.identity=org.apache.felix.scr)'
    ```
-   (see #512)
+   (see https://github.com/bndtools/bndtools/issues/512)
