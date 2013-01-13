@@ -1,3 +1,9 @@
 Welcome to the bndtools wiki!
 
-Select Pages tab for a list of wiki entries.
+[How-to-Wrap-Bundles](https://github.com/bndtools/bndtools/wiki/How-to-Wrap-Bundles)
+
+[How-to-Sign-Jars-using-Bndtools](https://github.com/bndtools/bndtools/wiki/How-to-Sign-Jars-using-Bndtools)
+
+[Migration-Guide to Bndtools 2](https://github.com/bndtools/bndtools/wiki/Migration-Guide)
+
+[Things-to-Be-Aware-Of](https://github.com/bndtools/bndtools/wiki/Things-to-Be-Aware-Of)
