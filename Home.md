@@ -7,3 +7,5 @@ Welcome to the bndtools wiki!
 [Migration-Guide to Bndtools 2](https://github.com/bndtools/bndtools/wiki/Migration-Guide)
 
 [Things-to-Be-Aware-Of](https://github.com/bndtools/bndtools/wiki/Things-to-Be-Aware-Of)
+
+[How To](https://github.com/bndtools/bndtools/wiki/How-To)
