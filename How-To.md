@@ -1,4 +1,3 @@
-
 ### Remove Bundles in Local Repo
 * Close Eclipse
 * Open workspace/yourproject/cnf/localrepo in file explorer or command line
@@ -15,3 +14,8 @@ Uninstalling the old version of bndtools seems to upset eclipse. I don't know wh
 
 To install the new version on a clean eclipse:-
 Install new software using the link on https://github.com/bndtools/bndtools (bottom of the page)
+
+### Lots of examples
+There are many examples which can help with using bndtools at [bndtools/aqute](https://github.com/bndtools/aQute)
+
+If you are unsure how to use bnd annotations look through the code..there are some excellent examples scattered throughout
