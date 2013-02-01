@@ -10,4 +10,4 @@ Welcome to the bndtools wiki!
 
 [How To](https://github.com/bndtools/bndtools/wiki/How-To)
 
-[Module Design](JARs,-Bundles,-&-Packages)
+[Module Design](/bndtools/bndtools/wiki/JARs,-Bundles,-&-Packages)
