@@ -9,3 +9,5 @@ Welcome to the bndtools wiki!
 [Things-to-Be-Aware-Of](https://github.com/bndtools/bndtools/wiki/Things-to-Be-Aware-Of)
 
 [How To](https://github.com/bndtools/bndtools/wiki/How-To)
+
+[Module Design](JARs,-Bundles,-&-Packages)
