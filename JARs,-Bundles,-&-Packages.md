@@ -25,6 +25,7 @@ Looking at [XOM](https://jpm4j.org/#/search?q=xom) you can see that the latest v
 If you go to the end you see the imports and exports as white (imports) and black (imports) boxes. Unfortunately, the exported packages are not versioned as you can see, they all have version 0.0.0. The [SpringSource bundle for XOM](https://jpm4j.org/#/p/nu.xom/com.springsource.nu.xom//1.2.5) has the latest version but versions the packages with 1.2.5, which is kind of arbitrary. 
 
 Another difference is that the original bundle only exports the following packages:
+
     nu.xom 0.0.0
     nu.xom.canonical 0.0.0
     nu.xom.converters 0.0.0
