@@ -1,5 +1,7 @@
 Welcome to the bndtools wiki!
 
+[How to access program arguments, a.k.a. command line arguments](https://github.com/bndtools/bndtools/wiki/Program-Arguments)
+
 [How-to-Wrap-Bundles](https://github.com/bndtools/bndtools/wiki/How-to-Wrap-Bundles)
 
 [How-to-Sign-Jars-using-Bndtools](https://github.com/bndtools/bndtools/wiki/How-to-Sign-Jars-using-Bndtools)
