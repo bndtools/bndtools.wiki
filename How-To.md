@@ -15,6 +15,11 @@ Uninstalling the old version of bndtools seems to upset eclipse. I don't know wh
 To install the new version on a clean eclipse:-
 Install new software using the link on https://github.com/bndtools/bndtools (bottom of the page)
 
+### Change OSGi Data Storage Location
+The default location for OSGi data storage in bndtools is the projects fw directory. To set it to a custom location use -runstorage: <required path>.
+
+Runtime framework property "org.osgiframework.storage" does not work. 
+
 ### Lots of examples
 There are many examples which can help with using bndtools at [bndtools/aqute](https://github.com/bndtools/aQute)
 
