@@ -1,4 +1,4 @@
-Updated to commit: 4bcceb1 (jar editor: do not print pointless '<no contents>' texts)
+Updated to commit: 6b62b26 (jar editor: fix aligning in printMultiMap)
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
