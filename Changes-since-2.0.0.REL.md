@@ -1,4 +1,4 @@
-Updated to commit: 1061cc5 (Central: fix a findbugs warning)
+Updated to commit: 4bcceb1 (jar editor: do not print pointless '<no contents>' texts)
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
@@ -10,6 +10,11 @@ Updated to commit: 1061cc5 (Central: fix a findbugs warning)
 * Fix #577: include/exclude decorators incorrectly shown on test packages (Ferry Huberts)
 * Fix #601: Suggested way to enhance build.xml targets does not work (Ferry Huberts)
 * Fix #604: NLS missing message (Ferry Huberts)
+* Fix #557: Prevent partially initialized Bnd Workspace(s) (Andrew Teirney)
+* Fix #562: Excessive building when files in cnf are modified (PK Söreide)
+* Fix #608: jar viewer v 2.0.0.REL produces corrupt "print" view (Ferry Huberts)
 
 ## Misc
 * Bndtools preferences i18n (Ferry Huberts)
+* Minor fixes and performance tuning of the builder (PK Söreide)
+* Minor fixes to the JAR viewer (Ferry Huberts)
