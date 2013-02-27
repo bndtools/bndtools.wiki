@@ -16,6 +16,7 @@ Updated to commit: 73992f3 - Add null check on IResource.getLocation()
 * Fix #603: Cannot release bundle containing deprecated private field in exported class (Ferry Huberts)
 
 ## Misc
+* Major performance tuning of the builder (PK Söreide)
+* Minor fixes of the builder (PK Söreide)
 * Bndtools preferences i18n (Ferry Huberts)
-* Minor fixes and performance tuning of the builder (PK Söreide)
 * Minor fixes to the JAR viewer (Ferry Huberts)
