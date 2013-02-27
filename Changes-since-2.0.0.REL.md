@@ -3,9 +3,9 @@ Updated to commit: 73992f3 - Add null check on IResource.getLocation()
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
 * Fix #598: Generate version control ignore files on project creation (Ferry Huberts)
-* Fix the bin directory during project creation (Ferry Huberts)
 
 ## Fixes
+* Fix the bin directory during project creation (Ferry Huberts)
 * Fix #510: bndrun.resolved files contain invalid paths to workspace bundles (Rafał Krzewski)
 * Fix #577: include/exclude decorators incorrectly shown on test packages (Ferry Huberts)
 * Fix #601: Suggested way to enhance build.xml targets does not work (Ferry Huberts)
