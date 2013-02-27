@@ -1,4 +1,4 @@
-Updated to commit: 6b62b26 (jar editor: fix aligning in printMultiMap)
+Updated to commit: 73992f3 - Add null check on IResource.getLocation()
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
@@ -13,6 +13,7 @@ Updated to commit: 6b62b26 (jar editor: fix aligning in printMultiMap)
 * Fix #557: Prevent partially initialized Bnd Workspace(s) (Andrew Teirney)
 * Fix #562: Excessive building when files in cnf are modified (PK Söreide)
 * Fix #608: jar viewer v 2.0.0.REL produces corrupt "print" view (Ferry Huberts)
+* Fix #603: Cannot release bundle containing deprecated private field in exported class (Ferry Huberts)
 
 ## Misc
 * Bndtools preferences i18n (Ferry Huberts)
