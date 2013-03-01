@@ -1,8 +1,9 @@
-Updated to commit: 73992f3 - Add null check on IResource.getLocation()
+Updated to commit: 35db8a7 - Merge pull request #486 from ateirney/bndclasspathpersister
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
 * Fix #598: Generate version control ignore files on project creation (Ferry Huberts)
+* Fix #486: Enable source attachments on libraries in 'Bnd Bundle Classpath' (Andrew Teirney)
 
 ## Fixes
 * Fix the bin directory during project creation (Ferry Huberts)
