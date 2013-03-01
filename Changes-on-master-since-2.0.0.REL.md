@@ -6,7 +6,6 @@ Updated to commit: 35db8a7 - Merge pull request #486 from ateirney/bndclasspathp
 * Fix #486: Enable source attachments on libraries in 'Bnd Bundle Classpath' (Andrew Teirney)
 
 ## Fixes
-* Fix the bin directory during project creation (Ferry Huberts)
 * Fix #510: bndrun.resolved files contain invalid paths to workspace bundles (Rafał Krzewski)
 * Fix #577: include/exclude decorators incorrectly shown on test packages (Ferry Huberts)
 * Fix #601: Suggested way to enhance build.xml targets does not work (Ferry Huberts)
@@ -19,5 +18,6 @@ Updated to commit: 35db8a7 - Merge pull request #486 from ateirney/bndclasspathp
 ## Misc
 * Major performance tuning of the builder (PK Söreide)
 * Minor fixes of the builder (PK Söreide)
+* Fix the bin directory during project creation (Ferry Huberts)
 * Bndtools preferences i18n (Ferry Huberts)
 * Minor fixes to the JAR viewer (Ferry Huberts)
