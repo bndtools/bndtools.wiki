@@ -1,4 +1,4 @@
-Updated to commit: 35db8a7 - Merge pull request #486 from ateirney/bndclasspathpersister
+Updated to commit: eb5afa6 - When checking deltas for updates use portal paths for run bundle set.
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
@@ -14,6 +14,7 @@ Updated to commit: 35db8a7 - Merge pull request #486 from ateirney/bndclasspathp
 * Fix #562: Excessive building when files in cnf are modified (PK Söreide)
 * Fix #608: jar viewer v 2.0.0.REL produces corrupt "print" view (Ferry Huberts)
 * Fix #603: Cannot release bundle containing deprecated private field in exported class (Ferry Huberts)
+* Fix #531: A few simple fixes and tweaks (Jacob Lewallen)
 
 ## Misc
 * Major performance tuning of the builder (PK Söreide)
