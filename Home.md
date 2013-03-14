@@ -1,5 +1,7 @@
 Welcome to the bndtools wiki!
 
+[2.1.0 Plan](https://github.com/bndtools/bndtools/wiki/Bndtools-2.1.0-Plan)
+
 [Changes on master since 2.0.0.REL](https://github.com/bndtools/bndtools/wiki/Changes-on-master-since-2.0.0.REL)
 
 [How to access program arguments, a.k.a. command line arguments](https://github.com/bndtools/bndtools/wiki/Program-Arguments)
