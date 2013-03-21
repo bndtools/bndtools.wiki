@@ -1,9 +1,10 @@
-Updated to commit: eb5afa6 - When checking deltas for updates use portal paths for run bundle set.
+Updated to commit: 7257574 - Allows URLs to be dropped on the repository.
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
 * Fix #598: Generate version control ignore files on project creation (Ferry Huberts)
 * Fix #486: Enable source attachments on libraries in 'Bnd Bundle Classpath' (Andrew Teirney)
+* Allows URLs to be dropped on the repository (Peter Kriens)
 
 ## Fixes
 * Fix #510: bndrun.resolved files contain invalid paths to workspace bundles (Rafał Krzewski)
