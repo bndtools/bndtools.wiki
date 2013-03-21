@@ -5,7 +5,7 @@ This page describes how to access the program arguments, a.k.a. the command line
 * You use the bnd DS annotations
 
 ## Notes
-* This functionality is present on the master branch; it is _not_ included in the 2.0.0 release
+* The functionality to set the program arguments in the bnd editor on the Run tab is present on the master branch; it is _not_ included in the 2.0.0 release
 
 ## Code
 ```
