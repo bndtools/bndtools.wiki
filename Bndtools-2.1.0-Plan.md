@@ -6,6 +6,6 @@
 
 * **Package Dependency Graph**. Visualization of the package dependencies among each other.
 
-* **EE-based Project Templates**. Don't create projects with the Eclipse JRE classpath container, use of the ee JARs instead (e.g. ee.minimum, ee.j2se).
+* **EE-based Project Templates**. Don't create projects with the Eclipse JRE classpath container, use of the ee JARs instead (e.g. ee.minimum, ee.j2se). Probably requires a better solution for #410 to show source of EE jars.
 
 * **Interactive Resolve**. Currently the resolver minimally interacts with the user to present optional requirements. This area could be enhanced e.g. choice between multiple alternatives ("which web container do you want, Jetty or Tomcat?")
