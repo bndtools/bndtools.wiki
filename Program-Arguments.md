@@ -4,6 +4,9 @@ This page describes how to access the program arguments, a.k.a. the command line
 * You use Declarative Service (DS)
 * You use the bnd DS annotations
 
+## Notes
+* This functionality is present on the master branch; it is _not_ included in the 2.0.0 release
+
 ## Code
 ```
   /*
@@ -23,6 +26,3 @@ This page describes how to access the program arguments, a.k.a. the command line
     args = (String[]) parameters.get(LAUNCHER_ARGUMENTS);
   }
 ```
-
-## Notes
-* This functionality is present on the master branch; it is _not_ included in the 2.0.0 release
