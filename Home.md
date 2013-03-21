@@ -14,6 +14,8 @@ Welcome to the bndtools wiki!
 
 [Things-to-Be-Aware-Of](https://github.com/bndtools/bndtools/wiki/Things-to-Be-Aware-Of)
 
+[Starting with OSGi: the BIG bundle](https://github.com/bndtools/bndtools/wiki/Big-Bad-Bundle) 
+
 [How To](https://github.com/bndtools/bndtools/wiki/How-To)
 
 [Module Design](/bndtools/bndtools/wiki/JARs,-Bundles,-&-Packages)
