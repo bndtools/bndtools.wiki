@@ -1,4 +1,4 @@
-Updated to commit: 7257574 - Allows URLs to be dropped on the repository.
+Updated to commit: bf26f6d - Merge branch 'master' of git://github.com/bndtools/bndtools
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
@@ -23,3 +23,5 @@ Updated to commit: 7257574 - Allows URLs to be dropped on the repository.
 * Fix the bin directory during project creation (Ferry Huberts)
 * Bndtools preferences i18n (Ferry Huberts)
 * Minor fixes to the JAR viewer (Ferry Huberts)
+* Improved a log message for an initialisation error (PK Söreide)
+* Update org.apache.felix.resolver to new snapshot (PK Söreide)
