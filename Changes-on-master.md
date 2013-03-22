@@ -1,3 +1,5 @@
+## Since 2.0.0.REL
+
 Updated to commit: bf26f6d - Merge branch 'master' of git://github.com/bndtools/bndtools
 
 ## New
