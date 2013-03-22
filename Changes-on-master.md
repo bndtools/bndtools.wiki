@@ -1,6 +1,6 @@
 ## Since 2.0.0.REL
 
-Updated to commit: bf26f6d - Merge branch 'master' of git://github.com/bndtools/bndtools
+Updated to commit: 9ceb53b - tutorial: fixes
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
@@ -18,6 +18,7 @@ Updated to commit: bf26f6d - Merge branch 'master' of git://github.com/bndtools/
 * Fix #608: jar viewer v 2.0.0.REL produces corrupt "print" view (Ferry Huberts)
 * Fix #603: Cannot release bundle containing deprecated private field in exported class (Ferry Huberts)
 * Fix #531: A few simple fixes and tweaks (Jacob Lewallen)
+* Bndtools tutorial fixes (Ferry Huberts)
 
 ## Misc
 * Major performance tuning of the builder (PK Söreide)
