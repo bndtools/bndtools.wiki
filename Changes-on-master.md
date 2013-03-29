@@ -1,6 +1,6 @@
 ## Since 2.0.0.REL
 
-Updated to commit: 9ceb53b - tutorial: fixes
+Updated to commit: 48b52c0 - Minor optimisation to PkgRenameParticipant
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
@@ -18,7 +18,9 @@ Updated to commit: 9ceb53b - tutorial: fixes
 * Fix #608: jar viewer v 2.0.0.REL produces corrupt "print" view (Ferry Huberts)
 * Fix #603: Cannot release bundle containing deprecated private field in exported class (Ferry Huberts)
 * Fix #531: A few simple fixes and tweaks (Jacob Lewallen)
+* Fix #624: Refactoring package name does not update the activator in bnd files (Ferry Huberts)
 * Bndtools tutorial fixes (Ferry Huberts)
+* Update biz.aQute.repository to latest version (Neil Bartlett)
 
 ## Misc
 * Major performance tuning of the builder (PK Söreide)
@@ -28,3 +30,4 @@ Updated to commit: 9ceb53b - tutorial: fixes
 * Minor fixes to the JAR viewer (Ferry Huberts)
 * Improved a log message for an initialisation error (PK Söreide)
 * Update org.apache.felix.resolver to new snapshot (PK Söreide)
+* Various improvements for repositories, like better drag&drop and tooltips (Peter Kriens)
