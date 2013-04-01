@@ -1,12 +1,15 @@
 ## Since 2.0.0.REL
 
-Updated to commit: 48b52c0 - Minor optimisation to PkgRenameParticipant
+Updated to commit: 9d75427 - fixed #617: NPE in ExtendedFormEditor.updatePageTitle
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
 * Fix #598: Generate version control ignore files on project creation (Ferry Huberts)
 * Fix #486: Enable source attachments on libraries in 'Bnd Bundle Classpath' (Andrew Teirney)
 * Allows URLs to be dropped on the repository (Peter Kriens)
+* Fix #627: Collect and display resolver logging output (Neil Bartlett)
+* Fix #572: JAR viewer: remember selected entry (Neil Bartlett)
+
 
 ## Fixes
 * Fix #510: bndrun.resolved files contain invalid paths to workspace bundles (Rafał Krzewski)
@@ -19,8 +22,11 @@ Updated to commit: 48b52c0 - Minor optimisation to PkgRenameParticipant
 * Fix #603: Cannot release bundle containing deprecated private field in exported class (Ferry Huberts)
 * Fix #531: A few simple fixes and tweaks (Jacob Lewallen)
 * Fix #624: Refactoring package name does not update the activator in bnd files (Ferry Huberts)
+* Fix #629: JAR viewer: file text is too small (Neil Bartlett)
+* Fix #617: NPE in ExtendedFormEditor.updatePageTitle (Neil Bartlett)
 * Bndtools tutorial fixes (Ferry Huberts)
 * Update biz.aQute.repository to latest version (Neil Bartlett)
+* Update the Felix resolver and fix an NPE in it (Neil Bartlett)
 
 ## Misc
 * Major performance tuning of the builder (PK Söreide)
@@ -31,3 +37,4 @@ Updated to commit: 48b52c0 - Minor optimisation to PkgRenameParticipant
 * Improved a log message for an initialisation error (PK Söreide)
 * Update org.apache.felix.resolver to new snapshot (PK Söreide)
 * Various improvements for repositories, like better drag&drop and tooltips (Peter Kriens)
+* Update the bnd resolver (Neil Bartlett)
