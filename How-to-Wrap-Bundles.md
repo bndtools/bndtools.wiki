@@ -16,3 +16,12 @@ Bundle-Version: 2.2.1
 After saving this file, look in the generated directory, voila, there is your bundle! You can reuse the same project for any number of bundles you want to wrap.
 
 You can then release the bundle to one of the repositories. Select the bnd.bnd file and select Release Bundle with the context menu.
+
+
+# Known Issues
+You can't directly use a 'wrap' project from other projects, since Eclipse needs the source tree for that to work. There are 2 workarounds for this:
+* Put the wrapped bundled in a repository and use it from there (as described above)
+* Unpack the source tree in the src folder of the project
+
+We're thinking on how we can fix this but haven't found a solution so far.
+See https://github.com/bndtools/bndtools/issues/579
