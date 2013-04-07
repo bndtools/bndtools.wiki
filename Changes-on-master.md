@@ -1,6 +1,6 @@
 ## Since 2.0.0.REL
 
-Updated to commit: 9d75427 - fixed #617: NPE in ExtendedFormEditor.updatePageTitle
+Updated to commit: 7e823ae - update the bnd build to the one with the API fix for #642
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
@@ -24,9 +24,14 @@ Updated to commit: 9d75427 - fixed #617: NPE in ExtendedFormEditor.updatePageTit
 * Fix #624: Refactoring package name does not update the activator in bnd files (Ferry Huberts)
 * Fix #629: JAR viewer: file text is too small (Neil Bartlett)
 * Fix #617: NPE in ExtendedFormEditor.updatePageTitle (Neil Bartlett)
+* Fix #631: Start a Coordinator (Neil Bartlett)
+* Fix #634: bndeditor: remove mention of 'OBR' (Neil Bartlett)
+* Fix #635: Get rid of greyed suggestion/example text in Version and Activator fields (Ferry Huberts)
+* Fix #642: Release fails (Ferry Huberts)
 * Bndtools tutorial fixes (Ferry Huberts)
 * Update biz.aQute.repository to latest version (Neil Bartlett)
 * Update the Felix resolver and fix an NPE in it (Neil Bartlett)
+* Tooltips are now set on all controls, not just Text controls (Ferry Huberts)
 
 ## Misc
 * Major performance tuning of the builder (PK Söreide)
