@@ -1,6 +1,6 @@
 Welcome to the bndtools wiki!
 
-[2.1.0 Plan](https://github.com/bndtools/bndtools/wiki/Bndtools-2.1.0-Plan)
+[2.2.0 Plan](https://github.com/bndtools/bndtools/wiki/Bndtools-2.2.0-Plan)
 
 [Changes on master](https://github.com/bndtools/bndtools/wiki/Changes-on-master)
 
