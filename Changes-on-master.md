@@ -29,6 +29,7 @@ Updated to commit: 6a08eca - Point to correct repository plugin from template re
 * Fix #635: Get rid of greyed suggestion/example text in Version and Activator fields (Ferry Huberts)
 * Fix #642: Release fails (Ferry Huberts)
 * Fix #480: Make sure bundles in cache are up-to-date (Neil Bartlett)
+* Fix #578: Bundle-Version: 2.0.4-20130114174750 makes generated jar NOT show up in the Repositories view (Neil Bartlett)
 * Bndtools tutorial fixes (Ferry Huberts)
 * Update biz.aQute.repository to latest version (Neil Bartlett)
 * Update the Felix resolver and fix an NPE in it (Neil Bartlett)
