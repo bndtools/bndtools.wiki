@@ -1,6 +1,6 @@
 ## Since 2.0.0.REL
 
-Updated to commit: 7e823ae - update the bnd build to the one with the API fix for #642
+Updated to commit: 6a08eca - Point to correct repository plugin from template repositories.cnf
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
