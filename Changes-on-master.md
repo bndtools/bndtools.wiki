@@ -28,6 +28,7 @@ Updated to commit: 7e823ae - update the bnd build to the one with the API fix fo
 * Fix #634: bndeditor: remove mention of 'OBR' (Neil Bartlett)
 * Fix #635: Get rid of greyed suggestion/example text in Version and Activator fields (Ferry Huberts)
 * Fix #642: Release fails (Ferry Huberts)
+* Fix #480: Make sure bundles in cache are up-to-date (Neil Bartlett)
 * Bndtools tutorial fixes (Ferry Huberts)
 * Update biz.aQute.repository to latest version (Neil Bartlett)
 * Update the Felix resolver and fix an NPE in it (Neil Bartlett)
