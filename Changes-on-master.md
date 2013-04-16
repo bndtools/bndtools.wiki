@@ -5,7 +5,7 @@
 Updated to commit: eda4fba - The checked flag on the menu was always false
 
 ## New
-* Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
+* Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts), see also https://github.com/bndtools/bndtools/wiki/Program-Arguments
 * Fix #598: Generate version control ignore files on project creation (Ferry Huberts)
 * Fix #486: Enable source attachments on libraries in 'Bnd Bundle Classpath' (Andrew Teirney)
 * Allows URLs to be dropped on the repository (Peter Kriens)
