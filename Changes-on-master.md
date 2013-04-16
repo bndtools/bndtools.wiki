@@ -1,6 +1,6 @@
 ## Since 2.0.0.REL
 
-Updated to commit: edbf932 - Partial fix for #582: -runrequires doesn't appear to support substitution
+Updated to commit: eda4fba - The checked flag on the menu was always false
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts)
@@ -32,6 +32,10 @@ Updated to commit: edbf932 - Partial fix for #582: -runrequires doesn't appear t
 * Fix #578: Bundle-Version: 2.0.4-20130114174750 makes generated jar NOT show up in the Repositories view (Neil Bartlett)
 * Fix #508: Eclipse project name != bnd project name, NullPointerException occurs (Neil Bartlett)
 * Fix #519: Add/Remove Bndtools Project Nature actions should be contributed to Configure menu (Neil Bartlett)
+* Fix #649: Ant build-template refers to incorrect version of biz.aQute.bnd plugin (Ferry Huberts)
+* Fix #652: trigger eclipse to refresh the project after creating ignore files (Ferry Huberts)
+* Fix #329: bndtools repository tooling has problem with space in path name (Ferry Huberts)
+* Fix #349: bndtools (or bnd?) has problem with spaces in the workspace directory (Ferry Huberts)
 * Bndtools tutorial fixes (Ferry Huberts)
 * Update biz.aQute.repository to latest version (Neil Bartlett)
 * Update the Felix resolver and fix an NPE in it (Neil Bartlett)
