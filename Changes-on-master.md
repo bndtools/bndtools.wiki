@@ -1,5 +1,7 @@
 ## Since 2.0.0.REL
 
+**Note**: existing workspace should update their cnf/buildrepo/biz.aQute.launcher to version 1.0.6
+
 Updated to commit: eda4fba - The checked flag on the menu was always false
 
 ## New
