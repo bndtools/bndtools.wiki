@@ -1,10 +1,10 @@
 ## Since 2.0.0.REL
 
-**Notes**:
+Updated to commit: 0b1cd93 - Categorise project templates
+
+## Notes
 * Existing workspace should update their cnf/buildrepo/biz.aQute.launcher to version 1.0.6
 * We're deprecating running from a *.bnd file, which is why we're no longer showing the 'Run Requirement/Resolve' panel on the Run tab. Users are strongly adviced to migrate their run settings into *.bndrun files
-
-Updated to commit: 0b1cd93 - Categorise project templates
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts), see also https://github.com/bndtools/bndtools/wiki/Program-Arguments
