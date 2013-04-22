@@ -1,6 +1,6 @@
 ## Since 2.0.0.REL
 
-Updated to commit: 0b1cd93 - Categorise project templates
+Updated to commit: e9630a7 - fixes #503: Repositories view is empty on workspace startup
 
 ## Notes
 * Existing workspace should update their cnf/buildrepo/biz.aQute.launcher to version 1.0.6
@@ -41,6 +41,7 @@ Updated to commit: 0b1cd93 - Categorise project templates
 * Fix #652: trigger eclipse to refresh the project after creating ignore files (Ferry Huberts)
 * Fix #329: bndtools repository tooling has problem with space in path name (Ferry Huberts)
 * Fix #349: bndtools (or bnd?) has problem with spaces in the workspace directory (Ferry Huberts)
+* Fix #503: Repositories view is empty on workspace startup (Neil Bartlett)
 * Bndtools tutorial fixes (Ferry Huberts)
 * Update biz.aQute.repository to latest version (Neil Bartlett)
 * Update the Felix resolver and fix an NPE in it (Neil Bartlett)
