@@ -1,8 +1,10 @@
 ## Since 2.0.0.REL
 
-**Note**: existing workspace should update their cnf/buildrepo/biz.aQute.launcher to version 1.0.6
+**Notes**:
+* Existing workspace should update their cnf/buildrepo/biz.aQute.launcher to version 1.0.6
+* We're deprecating running from a *.bnd file, which is why we're no longer showing the 'Run Requirement/Resolve' panel on the Run tab. Users are strongly adviced to migrate their run settings into *.bndrun files
 
-Updated to commit: eda4fba - The checked flag on the menu was always false
+Updated to commit: 0b1cd93 - Categorise project templates
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts), see also https://github.com/bndtools/bndtools/wiki/Program-Arguments
@@ -11,7 +13,8 @@ Updated to commit: eda4fba - The checked flag on the menu was always false
 * Allows URLs to be dropped on the repository (Peter Kriens)
 * Fix #627: Collect and display resolver logging output (Neil Bartlett)
 * Fix #572: JAR viewer: remember selected entry (Neil Bartlett)
-
+* Don't show Run Requirement/Resolve panel for bnd.bnd files (Neil Bartlett)
+* Added API project template (Neil Bartlett)
 
 ## Fixes
 * Fix #510: bndrun.resolved files contain invalid paths to workspace bundles (Rafał Krzewski)
@@ -53,3 +56,4 @@ Updated to commit: eda4fba - The checked flag on the menu was always false
 * Update org.apache.felix.resolver to new snapshot (PK Söreide)
 * Various improvements for repositories, like better drag&drop and tooltips (Peter Kriens)
 * Update the bnd resolver (Neil Bartlett)
+* Categorise project templates (Neil Bartlett)
