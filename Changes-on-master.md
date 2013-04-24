@@ -1,6 +1,6 @@
 ## Since 2.0.0.REL
 
-Updated to commit: e9630a7 - fixes #503: Repositories view is empty on workspace startup
+Updated to commit: e0cd925 - Revert "Fix NPE if trying to release build.bnd"
 
 ## Notes
 * Existing workspace should update their cnf/buildrepo/biz.aQute.launcher to version 1.0.6
@@ -42,6 +42,7 @@ Updated to commit: e9630a7 - fixes #503: Repositories view is empty on workspace
 * Fix #329: bndtools repository tooling has problem with space in path name (Ferry Huberts)
 * Fix #349: bndtools (or bnd?) has problem with spaces in the workspace directory (Ferry Huberts)
 * Fix #503: Repositories view is empty on workspace startup (Neil Bartlett)
+* Fix #664: release: always uses the 'Release' repo (PK Söreide)
 * Bndtools tutorial fixes (Ferry Huberts)
 * Update biz.aQute.repository to latest version (Neil Bartlett)
 * Update the Felix resolver and fix an NPE in it (Neil Bartlett)
