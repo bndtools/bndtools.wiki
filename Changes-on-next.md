@@ -1,6 +1,6 @@
 ## Since 2.1.0.REL
 
-Updated to commit: e0cd925 - Revert "Fix NPE if trying to release build.bnd"
+Updated to commit: e7262b7 - Merge branch 'master' into next
 
 The main theme for this version is JPM integration.
 
