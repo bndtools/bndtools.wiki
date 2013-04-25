@@ -4,6 +4,8 @@ Welcome to the bndtools wiki!
 
 [Changes on master](https://github.com/bndtools/bndtools/wiki/Changes-on-master)
 
+[Changes in 2.1.0](https://github.com/bndtools/bndtools/wiki/Changes-in-2.1.0)
+
 [How to access program arguments, a.k.a. command line arguments](https://github.com/bndtools/bndtools/wiki/Program-Arguments)
 
 [How-to-Wrap-Bundles](https://github.com/bndtools/bndtools/wiki/How-to-Wrap-Bundles)
