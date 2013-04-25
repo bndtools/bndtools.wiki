@@ -5,7 +5,7 @@ Updated to commit: e7262b7 - Merge branch 'master' into next
 The main theme for this version is JPM integration.
 
 ## Notes
-* We no longer support Eclipse 3.5 (Gallileo) and 3.6 (Helios). The minimum version of Eclipse now is 3.7.2 (Indigo SR2).
+* We no longer support Eclipse 3.5 (Galileo) and 3.6 (Helios). The minimum version of Eclipse now is 3.7.2 (Indigo SR2).
 
 ## JPM Integration
 * Added JPM browser view (Neil Bartlett)
