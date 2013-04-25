@@ -4,7 +4,7 @@ Updated to commit: e0cd925 - Revert "Fix NPE if trying to release build.bnd"
 
 ## Notes
 * Existing workspace should update their cnf/buildrepo/biz.aQute.launcher to version 1.0.6
-* We're deprecating running from a *.bnd file, which is why we're no longer showing the 'Run Requirement/Resolve' panel on the Run tab. Users are strongly adviced to migrate their run settings into *.bndrun files
+* We're deprecating running from a *.bnd file, which is why we're no longer showing the 'Run Requirement/Resolve' panel on the Run tab. Users are strongly advised to migrate their run settings into *.bndrun files
 
 ## New
 * Fix #589: bnd editor: missing 'Program Arguments' (Ferry Huberts), see also https://github.com/bndtools/bndtools/wiki/Program-Arguments
