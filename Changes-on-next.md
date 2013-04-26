@@ -1,6 +1,6 @@
 ## Since 2.1.0.REL
 
-Updated to commit: e7262b7 - Merge branch 'master' into next
+Updated to commit: eec6406 manual: add a safety check to the deploy script
 
 The main theme for this version is JPM integration.
 
@@ -13,6 +13,7 @@ The main theme for this version is JPM integration.
 * Drag URLs from JPM to project buildpath (Neil Bartlett)
 * New version of JPM plugin (Neil Bartlett)
 * Display resource description in JPM Dependency Dialog (Neil Bartlett)
+* Integrated JPM search into RepositoriesView (Neil Bartlett)
 
 ## New
 * Build against Eclipse 3.7.2 (Neil Bartlett)
