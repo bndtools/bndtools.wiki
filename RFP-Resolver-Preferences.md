@@ -9,3 +9,19 @@ R5 resolving may produce multiple matches for the same requirement. For example 
 * Preferences should be able to prevent capabilities being returned from the `findProviders()` method, e.g. to express that CapB is unacceptable.
 * Preferences may be provided via the interactive resolve GUI in Bndtools.
 * Preferences may be persisted in a workspace file, to avoid repeated prompting with the same questions.
+
+## Technical Solution
+
+Okay I know this is an RFP but I can't resist some discussion of possible solutions.
+
+A preference is a match rule. The resolve context calls the `findProviders()` method of each repository and then applies the rulebase to the capabilities. Each matching rule adjusts the score of the target capability, or removes it entirely.
+
+Examples of rules, in a kind of pseudo-code:
+
+* "For namespace `osgi.extender` matching `(osgi.extender=osgi.ds)(osgi.identity=org.eclipse.equinox.ds)` adjust score -10"
+* "For namespace `osgi.extender` matching `(osgi.extender=osgi.ds)(osgi.identity=org.apache.felix.scr)` adjust score +10"
+
+Together these ensure Felix SCR is preferred over Equinox DS. To ensure we *never* get Equinox DS:
+
+* "For namespace `osgi.extender` matching `(osgi.extender=osgi.ds)(osgi.identity=org.eclipse.equinox.ds)` remove provider"
+
