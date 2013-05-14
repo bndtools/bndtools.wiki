@@ -8,4 +8,4 @@
 
 * **EE-based Project Templates**. Don't create projects with the Eclipse JRE classpath container, use of the ee JARs instead (e.g. ee.minimum, ee.j2se). Probably requires a better solution for #410 to show source of EE jars.
 
-* **Interactive Resolve**. Currently the resolver minimally interacts with the user to present optional requirements. This area could be enhanced e.g. choice between multiple alternatives ("which web container do you want, Jetty or Tomcat?")
+* **Interactive Resolve**. Currently the resolver minimally interacts with the user to present optional requirements. This area could be enhanced e.g. choice between multiple alternatives ("which web container do you want, Jetty or Tomcat?") [see RFP](RFP-Resolver-Preferences)
