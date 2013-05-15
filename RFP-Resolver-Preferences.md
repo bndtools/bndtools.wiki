@@ -25,3 +25,12 @@ Together these ensure Felix SCR is preferred over Equinox DS. To ensure we *neve
 
 * "For namespace `osgi.extender` matching `(osgi.extender=osgi.ds)(osgi.identity=org.eclipse.equinox.ds)` remove provider"
 
+## ResolverHook Plugin Interface
+
+Bnd 2.2 supports a `ResolverHook` plugin interface, similar to the OSGi standard interface of the same name. If installed as a workspace plugin, the Resolve Context will call its `filterMatches` method before returning the provider candidates to the resolver. The solution could be built on this hook plugin; however this approach has some limitations:
+
+* The plugin is installed into the Workspace, and so affects all resolutions against all bndrun files in that workspace. We will probably need different rules for different bndrun files.
+*  The `filterMatches` method takes a Collection rather than a List, therefore it is easy to remove matches but hard to reorder them.
+* If rules are persisted in the bndrun file but the plugin is not installed in the workspace, then no rule processing will occur.
+
+Probably the rule processing needs to be implemented directly in the Resolve Context.
