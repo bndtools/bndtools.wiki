@@ -10,3 +10,5 @@ Put stuff here that you want to discuss
 * Using DS in Bndtools (Ferry)
 * Development / Release processes (Ferry)
 * Repository scalability, let's make it _fast_ (Ferry)
+* CI - Development / Test / Release - with baselining (PK)
+* Bundle server (PK)
