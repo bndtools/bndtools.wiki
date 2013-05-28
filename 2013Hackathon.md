@@ -8,3 +8,4 @@ Put stuff here that you want to discuss
 * JPM Integration (Neil)
 * Simplifying cnf contents as far as possible.. convention over configuration! (Neil)
 * Using DS in Bndtools (Ferry)
+* Development / Release processes (Ferry)
