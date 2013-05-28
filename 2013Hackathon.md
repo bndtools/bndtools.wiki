@@ -9,3 +9,4 @@ Put stuff here that you want to discuss
 * Simplifying cnf contents as far as possible.. convention over configuration! (Neil)
 * Using DS in Bndtools (Ferry)
 * Development / Release processes (Ferry)
+* Repository scalability, let's make it _fast_ (Ferry)
