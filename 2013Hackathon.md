@@ -3,5 +3,8 @@ Put stuff here that you want to discuss
 
 * bla (Ferry)
 * Release process and baselining of bundles (Paul)
-* Wizzard to manually influence the resolver process (Paul)
+* Wizzard to manually influence the resolver process (Paul) (Neil)
 * Templates for workspace setup (Paul)
+* Multiple bnd workspaces in one Eclipse workspace (Neil)
+* JPM Integration
+* Simplifying cnf contents as far as possible.. convention over configuration! (Neil)
