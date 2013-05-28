@@ -7,3 +7,4 @@ Put stuff here that you want to discuss
 * Multiple bnd workspaces in one Eclipse workspace (Neil)
 * JPM Integration (Neil)
 * Simplifying cnf contents as far as possible.. convention over configuration! (Neil)
+* Using DS in Bndtools (Ferry)
