@@ -23,5 +23,6 @@ Put stuff here that you want to discuss
 ## Others
 * Templates for workspace setup (Paul)
 * Multiple bnd workspaces in one Eclipse workspace (Neil)
-* JPM Integration (Neil)
+* JPM Integration (Neil+Peter)
 * Simplifying cnf contents as far as possible.. convention over configuration! (Neil)
+* projects need touching before get rid of errors (Peter)
