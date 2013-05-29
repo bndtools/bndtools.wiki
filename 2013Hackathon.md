@@ -16,7 +16,7 @@ Put stuff here that you want to discuss
 * Repository scalability, let's make it _fast_ (Ferry)
 * Bundle server (PK)
 * How to make the repositories view kick-ass, and when to do it (Ferry)
-* How to open up repoindex for arbitrary resource types? (Bram, see osgi/bindex#34)
+* How to open up repoindex for arbitrary resource types? (Bram, see osgi/bindex#34) (Marcel)
 
 ## Processes
 * Development / Release processes (Ferry)
