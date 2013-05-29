@@ -15,6 +15,7 @@ Put stuff here that you want to discuss
 ## Repositories
 * Repository scalability, let's make it _fast_ (Ferry)
 * Bundle server (PK)
+* How to make the repositories view kick-ass, and when to do it (Ferry)
 
 ## Processes
 * Development / Release processes (Ferry)
