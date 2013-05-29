@@ -12,3 +12,4 @@ Put stuff here that you want to discuss
 * Repository scalability, let's make it _fast_ (Ferry)
 * CI - Development / Test / Release - with baselining (PK)
 * Bundle server (PK)
+* Resolving, ways it now fails and how we can improve it (Ferry)
