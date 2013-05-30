@@ -27,3 +27,5 @@ Put stuff here that you want to discuss
 * JPM Integration (Neil+Peter)
 * Simplifying cnf contents as far as possible.. convention over configuration! (Neil)
 * projects need touching before get rid of errors (Peter)
+* External tools (node.js,mongo) (Peter)
+
