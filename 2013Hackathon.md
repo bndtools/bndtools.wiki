@@ -17,6 +17,7 @@ Put stuff here that you want to discuss
 * Bundle server (PK)
 * How to make the repositories view kick-ass, and when to do it (Ferry)
 * How to open up repoindex for arbitrary resource types? (Bram, see osgi/bindex#34) (Marcel)
+* Should cnf be able to come from a repository? (Peter)
 
 ## Processes
 * Development / Release processes (Ferry)
