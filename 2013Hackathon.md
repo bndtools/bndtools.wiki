@@ -1,12 +1,16 @@
 # Discussion List
 Put stuff here that you want to discuss
 
+# Priorities
+
+* Release process and baselining of bundles (Paul) (Marcel)
+* Maven integration (Peter)
+* Resolving (Wizard to manually influence the resolver process) (Paul) (Neil) (Marcel) (Ferry)
+* cnf and JPM integration, simplifying cnf contents (Should cnf be able to come from a repository?) (Peter) (Neil+Peter)
+
 ## Resolving
-* Wizard to manually influence the resolver process (Paul) (Neil) (Marcel)
-* Resolving, ways it now fails and how we can improve it (Ferry)
 
 ## Release Tooling
-* Release process and baselining of bundles (Paul) (Marcel)
 * CI - Development / Test / Release - with baselining (PK)
 
 ## Code Related
@@ -17,16 +21,13 @@ Put stuff here that you want to discuss
 * Bundle server (PK)
 * How to make the repositories view kick-ass, and when to do it (Ferry)
 * How to open up repoindex for arbitrary resource types? (Bram, see osgi/bindex#34) (Marcel)
-* Should cnf be able to come from a repository? (Peter)
 
 ## Processes
 * Development / Release processes (Ferry)
 
 ## Others
 * Templates for workspace setup (Paul)
+* Wizards (Tim)
 * Multiple bnd workspaces in one Eclipse workspace (Neil)
-* JPM Integration (Neil+Peter)
-* Simplifying cnf contents as far as possible.. convention over configuration! (Neil)
 * projects need touching before get rid of errors (Peter)
 * External tools (node.js,mongo) (Peter)
-
