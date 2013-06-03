@@ -3,7 +3,7 @@ Put stuff here that you want to discuss
 
 # Priorities
 
-* Release process and baselining of bundles (Paul) (Marcel)
+* Release process and baselining of bundles (CI - Development / Test / Release - with baselining) (Paul) (Marcel) (PK)
 * Maven integration (Peter)
 * Resolving (Wizard to manually influence the resolver process) (Paul) (Neil) (Marcel) (Ferry)
 * cnf and JPM integration, simplifying cnf contents (Should cnf be able to come from a repository?) (Peter) (Neil+Peter)
@@ -11,7 +11,6 @@ Put stuff here that you want to discuss
 ## Resolving
 
 ## Release Tooling
-* CI - Development / Test / Release - with baselining (PK)
 
 ## Code Related
 * Using DS in Bndtools (Ferry)
