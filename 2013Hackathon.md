@@ -3,7 +3,7 @@ Put stuff here that you want to discuss
 
 # Priorities
 
-* Release process and baselining of bundles (CI - Development / Test / Release - with baselining) (Paul) (Marcel) (PK)
+* Release process and baselining of bundles (CI - Development / Test / Release - with baselining) (Paul) (Marcel) (PK) [design discussion](2013Hackathon-release-planning.jpeg)
 * Maven integration (Peter)
 * Resolving (Wizard to manually influence the resolver process) (Paul) (Neil) (Marcel) (Ferry)
 * cnf and JPM integration, simplifying cnf contents (Should cnf be able to come from a repository?) (Peter) (Neil+Peter)
