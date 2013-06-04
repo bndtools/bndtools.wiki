@@ -7,6 +7,7 @@ Put stuff here that you want to discuss
 * Maven integration (Peter)
 * Resolving (Wizard to manually influence the resolver process) (Paul) (Neil) (Marcel) (Ferry)
 * cnf and JPM integration, simplifying cnf contents (Should cnf be able to come from a repository?) (Peter) (Neil+Peter)
+* Update bnd to use gradle by default (instead of Ant) [Chris Frost's EclipseCon talk](http://www.eclipsecon.org/2013/sessions/mastering-bundle-building)
 
 ## Resolving
 
