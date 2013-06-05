@@ -5,7 +5,7 @@ Put stuff here that you want to discuss
 
 * Release process and baselining of bundles (CI - Development / Test / Release - with baselining) (Paul) (Marcel) (PK) [design discussion](2013Hackathon-release-planning.jpeg)
 * Maven integration (Peter)
-* Resolving (Wizard to manually influence the resolver process) (Paul) (Neil) (Marcel) (Ferry)
+* Resolving (Wizard to manually influence the resolver process) (Paul) (Neil) (Marcel) (Ferry) [wireframe from whiteboard](2013Hackathon-resolution-preferences.jpeg)
 * cnf and JPM integration, simplifying cnf contents (Should cnf be able to come from a repository?) (Peter) (Neil+Peter)
 * Update bnd to use gradle by default (instead of Ant) [Chris Frost's EclipseCon talk](http://www.eclipsecon.org/2013/sessions/mastering-bundle-building)
 
