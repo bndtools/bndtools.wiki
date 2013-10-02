@@ -3,6 +3,7 @@
 This page describes the changes since 2.1.0.REL.
 
 It describes the changes in Bndtools itself, not those in Bnd (which is used internally in Bndtools).
+
 For the bnd changes, see https://github.com/bndtools/bnd/wiki/Changes-in-2.2.0.
 
 ## Notes
