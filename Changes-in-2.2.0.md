@@ -3,9 +3,7 @@
 This page describes the changes since 2.1.0.REL.
 
 It describes the changes in Bndtools itself, not those in Bnd (which is used internally in Bndtools).
-
-Updated to commit f3df793
-
+For the bnd changes, see https://github.com/bndtools/bnd/wiki/Changes-in-2.2.0.
 
 ## Notes
 * Bndtools now requires at least Eclipse 3.7.2 (Indigo SR2)
@@ -29,6 +27,7 @@ Updated to commit f3df793
 ## Fixes
 * Fix #619: replace exisiting build entry on 'add to build path' (Neil Bartlett)
 * Fix #681: Dragging version of dependency to -buildpath => use Major.minor segments only (Neil Bartlett)
+* Fix #682: Wrong plugin class used for HttpBasicAuthURLConnector (Ferry Huberts)
 * Fix #686: add -runsystemcapabilities to bndrun files by default (Ferry Huberts)
 * Fix #694: Allow override of proposed release version (PK Söreide)
 * Fix #673: Use a macro to ensure welcome page has correct Bndtools version (Ferry Huberts)
@@ -40,6 +39,8 @@ Updated to commit f3df793
 * Fix #704: Bnd Editor: Run tab: workspace repository must be first (Neil Bartlett)
 * Fix #712: Renaming project throws NPE when framework running (Neil Bartlett)
 * Fix #719: new project wizard should skip the 'Java Settings' (Neil Bartlett)
+* Fix #722: Saving a bndrun causes stack overflow (Bryan Hunt)
+* Fix #740: Add ee.minimum 1.2.1 and osgi.core 4.3.1 to buildrepo template (BJ Hargrave)
 * Allow drag from an IndexedRepo with non-workspace files (Neil Bartlett)
 * Allow run from project without bnd.bnd (Neil Bartlett)
 * Better error reporing and quick-fixes (Neil Bartlett)
