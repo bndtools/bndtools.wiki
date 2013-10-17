@@ -1,4 +1,4 @@
-This page describes the changes since 2.1.0.REL. Changes in bnd (which is used internally in Bndtools) can be found [here][1].
+This page describes the changes since bndtools 2.1.0.REL. Changes in bnd (which is used internally in Bndtools) can be found [here][1].
 
 You can download the release from: ......
 
