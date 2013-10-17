@@ -1,5 +1,7 @@
 This page describes the changes since 2.1.0.REL. Changes in bnd (which is used internally in Bndtools) can be found [here][1].
 
+You can download the release from: ......
+
 ## Notes
 * Bndtools now requires at least Eclipse 3.7.2 (Indigo SR2)
 * Existing workspaces should update their cnf/buildrepo/biz.aQute.launcher to version 1.0.6 to fix issues with paths containing whitespace.
