@@ -46,4 +46,4 @@ This page describes the changes since 2.1.0.REL. Changes in bnd (which is used i
 * Various improvements to the templates (Various)
 * Various fixes to included bnd plugins (Various)
 
-[1]: https://github.com/bndtools/bnd/wiki/Changes-in-2.2.0
+[1]: https://github.com/bndtools/bnd/wiki/bnd-2.2.0.REL
