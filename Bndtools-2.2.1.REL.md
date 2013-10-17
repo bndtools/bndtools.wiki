@@ -1,5 +1,3 @@
-## Bndtools 2.2.1.REL
-
 This page describes the changes since 2.1.0.REL. Changes in bnd (which is used internally in Bndtools) can be found [here][1].
 
 ## Notes
