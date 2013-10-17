@@ -1,5 +1,7 @@
 ## Bndtools 2.2.0.REL
 
+Note: 2.2.0.REL was never officially released.
+
 This page describes the changes since 2.1.0.REL.
 
 It describes the changes in Bndtools itself, not those in Bnd (which is used internally in Bndtools).
