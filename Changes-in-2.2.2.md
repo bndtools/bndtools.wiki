@@ -1,6 +1,6 @@
 This page describes the changes since bndtools 2.1.0.REL. Changes in bnd (which is used internally in Bndtools) can be found [here][1].
 
-You can download the release from: https://github.com/bndtools/bndtools/releases/tag/2.2.2.REL
+You can download the release from [Github](https://github.com/bndtools/bndtools/releases/tag/2.2.2.REL) or [Cloudbees continuous integration server](https://bndtools.ci.cloudbees.com/job/bndtools.master/599/).
 
 ## Notes
 * Bndtools now requires at least Eclipse 3.7.2 (Indigo SR2)
