@@ -1,5 +1,7 @@
 This page describes the changes since bndtools 2.1.0.REL. Changes in bnd (which is used internally in Bndtools) can be found [here][1].
 
+The easiest way to install this plugin is from the Eclipse Marketplace. You can also do this manually from the Eclipse install command. The update site is http://bndtools-updates.s3.amazonaws.com
+
 You can download the release from [GitHub](https://github.com/bndtools/bndtools/releases/tag/2.2.2.REL) or [CloudBees continuous integration server](https://bndtools.ci.cloudbees.com/job/bndtools.master/599/).
 
 ## Notes
