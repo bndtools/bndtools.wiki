@@ -1,4 +1,4 @@
-## Since 2.2.1.REL
+## Since 2.2.2.REL
 
 Updated to commit:
 
