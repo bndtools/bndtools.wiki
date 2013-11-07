@@ -1,5 +1,7 @@
 ## Since 2.2.2.REL
 
+*Note:* This page describes the unreleased development version
+
 Updated to commit: fed0a90
 
 ## Notes
