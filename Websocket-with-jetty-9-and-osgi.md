@@ -25,8 +25,6 @@ public class MyWebSocket {
 ```
 package example;
 public class MyWebSocketServlet extends WebSocketServlet {
-	private static final long serialVersionUID = 1L;
-
 	@Override
 	public void configure(WebSocketServletFactory arg0) {
 		arg0.register(LanternWebSocket.class);
