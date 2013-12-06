@@ -32,7 +32,7 @@ public class MyWebSocketServlet extends WebSocketServlet {
 }
 ```
 
-**WEB-INF/web.xml** - inside bundle. This was easiest means to "register" servlet with Jetty. Maybe in the future something like the felix whiteboard bundle will be available to detect an available WebSocket.
+**WEB-INF/web.xml** - inside bundle. This was easiest means to "register" servlet with Jetty. Maybe in the future something like the felix whiteboard bundle will be available to detect an available WebSocket rather than including this web.xml file.
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app xmlns:javaee="http://java.sun.com/xml/ns/javaee"
