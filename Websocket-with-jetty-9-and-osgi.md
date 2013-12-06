@@ -2,6 +2,10 @@ See [Servlet with Jetty 7 and OSGI](Servlet with Jetty 7 and OSGI) for working w
 
 For Websockets and Jetty 9, here's what I did to connect a simple Jetty WebSocket client to a Jetty WebSocket server. I wanted to host the server in an OSGI container.
 
+First off, I downloaded the Jetty 9 distribution, then drug all of the jetty-distribution-9.1.0.v20131115/lib/*.jar into the Eclipse Repositories view Local repository (this view comes with bndtools). This allowed me to quickly add the Jetty bundles as available build and runtime bundles for this example.
+
+I created a new OSGI bnd project called mybundle and a few files:
+
 **MyWebSocket.java** - where you do your WebSocket implementation.
 ```
 package example;
@@ -173,4 +177,6 @@ Service-Component: \
 Bundle-Version:0.0.0.${tstamp}
 ```
 
-I ran the SimpleEchoClient in eclipse as a Java app. To connect to your WebSocket, the first argument to the SimpleEchoClient.main() should be something like this ws://localhost:8080/mybundle/echo/sdf
+**To test**
+1) Run the run.bndrun to start the server
+2) Run the SimpleEchoClient in eclipse as a Java app. First argument to the SimpleEchoClient app should be something like this ws://localhost:8080/mybundle/echo/sdf
