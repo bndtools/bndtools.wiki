@@ -1,3 +1,5 @@
+UPDATE: I learned that the org.apache.felix.http.jetty-2.2.0 (from bndhub bundles) or 2.2.1 bundle from felix distribution contain Jetty 7. Currently Jetty 9 is the version that contains support for WebSockets.  Look at [WebSocket with Jetty 9 and OSGI](WebSocket with Jetty 9 and OSGI) for more details relating to WebSockets.
+
 My goal -- Attempt to use a Servlet (then WebSocket) with jetty and OSGI. 
 
 I tried to follow this: http://www.ralfebert.de/archive/java/osgi_server/
