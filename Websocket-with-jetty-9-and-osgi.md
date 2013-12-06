@@ -139,7 +139,7 @@ Bundle-Version:0.0.0.${tstamp}
 -runvm:-Djetty.home.bundle=org.eclipse.jetty.osgi.boot
 ```
 
-I used the sample Example WebSocket Client code from here to test the WebSocket server code - http://www.eclipse.org/jetty/documentation/current/jetty-websocket-client-api.html
+I used the example WebSocket Client code from here to test the WebSocket server code - http://www.eclipse.org/jetty/documentation/current/jetty-websocket-client-api.html
 
 **the clienttest bnd.bnd file** -- I included the bnd.bnd I used to build the code from the client example. I basically just added the jetty bundles to the buildpath.
 ```
