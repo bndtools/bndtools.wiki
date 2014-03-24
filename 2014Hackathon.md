@@ -12,6 +12,8 @@ Here you can raise topics that you want to have discussed during the 2014 Hackat
 
 * Introducing .bndtest projects (Marcel) - For each "integration test" we now need to make a new project, which means we end up with a lot of projects if we use a lot of different test configurations. I'd like to introduce a .bndtest extension that defines an integration test so we can have multiple in a single project.
 
+* Working with fixed version bundle dependencies on workspace bundles (Paul) - Unreleased bundle versions can't be used currently when specifying a version for a build dependency. 
+
 # Priorities
 
 These will be decided when the Hackathon starts and recorded here.
