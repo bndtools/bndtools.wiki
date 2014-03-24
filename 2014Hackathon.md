@@ -6,6 +6,10 @@ Here you can raise topics that you want to have discussed during the 2014 Hackat
 
 * Java 8 & baselining / diffing (All)
 
+* Maven-related topics:
+ * Discuss what needs to be done before the bnd-maven-plugin can be released
+ * Discuss how Maven-centric people can take more advantage of bnd/bndtools
+
 # Priorities
 
 These will be decided when the Hackathon starts and recorded here.
