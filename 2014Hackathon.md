@@ -14,6 +14,8 @@ Here you can raise topics that you want to have discussed during the 2014 Hackat
 
 * Working with fixed version bundle dependencies on workspace bundles (Paul) - Unreleased bundle versions can't be used currently when specifying a version for a build dependency. 
 
+* Allow multiple persons to perform a release (Ferry)
+
 # Priorities
 
 These will be decided when the Hackathon starts and recorded here.
