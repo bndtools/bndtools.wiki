@@ -16,6 +16,10 @@ Here you can raise topics that you want to have discussed during the 2014 Hackat
 
 * Allow multiple persons to perform a release (Ferry)
 
+* Situation surrounding ee.j2se, we really need one for 7 and 8 (Ferry)
+
+* Making more use of DS in bndtools (Ferry)
+
 # Priorities
 
 These will be decided when the Hackathon starts and recorded here.
