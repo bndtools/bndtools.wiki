@@ -2,7 +2,7 @@
 
 *Note:* This page describes the unreleased development version
 
-Updated to commit: a2ad1aa
+Updated to commit: 3b065a8
 
 ## Notes
 * We added JUnit 4 support for regular (non-integration) tests to the project templates. Integration tests are restricted to JUnit 3 until we find the time and inspiration to update our JUnit runner (patches welcome!). If you're creating a new project in an existing workspace (with an existing cnf) then you might want to add the JUnit and Hamcrest-Core jars to your buildrepo, or re-create your cnf.
@@ -28,6 +28,8 @@ Updated to commit: a2ad1aa
 * Fix #800: Generate Maven layout settings from new Bnd project wizard (Ferry Huberts)
 * Fix #816: Ant build does not work, tasks missing (Marcel Offermans)
 * Fix #819: Error persisting package model for project: ... (Ferry Huberts)
+* Fix #822: Quickfix on bundle version removes qualifier (PK Soreide)
+Fix #825: JarViewer: hex view must use a fixed width font (Ferry Huberts)
 * Fixes and minor enhancements to the release functionality (PK Soreide)
 * Remove exact duplicates from RunBundles after resolution wizard finishes (Carter Smithhart)
 * Improved JUnit test case selections (Peter Kriens)
@@ -37,3 +39,6 @@ Updated to commit: a2ad1aa
 * Various fixes and improvements to the release tooling (PK Söreide)
 
 ## Misc
+* The Ant headless build template files will now use the ```build.ant.properties``` file
+  instead of the ```build.properties``` file.
+* The old gradle plugin was removed.
