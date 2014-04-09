@@ -29,7 +29,7 @@ Updated to commit: 3b065a8
 * Fix #816: Ant build does not work, tasks missing (Marcel Offermans)
 * Fix #819: Error persisting package model for project: ... (Ferry Huberts)
 * Fix #822: Quickfix on bundle version removes qualifier (PK Soreide)
-Fix #825: JarViewer: hex view must use a fixed width font (Ferry Huberts)
+* Fix #825: JarViewer: hex view must use a fixed width font (Ferry Huberts)
 * Fixes and minor enhancements to the release functionality (PK Soreide)
 * Remove exact duplicates from RunBundles after resolution wizard finishes (Carter Smithhart)
 * Improved JUnit test case selections (Peter Kriens)
