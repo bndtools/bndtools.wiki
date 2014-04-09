@@ -2,7 +2,7 @@
 
 *Note:* This page describes the unreleased development version
 
-Updated to commit: 3b065a8
+Updated to commit: 3a367f7
 
 ## Notes
 * We added JUnit 4 support for regular (non-integration) tests to the project templates. Integration tests are restricted to JUnit 3 until we find the time and inspiration to update our JUnit runner (patches welcome!). If you're creating a new project in an existing workspace (with an existing cnf) then you might want to add the JUnit and Hamcrest-Core jars to your buildrepo, or re-create your cnf.
