@@ -18,6 +18,7 @@ Updated to commit: 840f557
 * Fix #765: release tool: ui need to indicate when no version adjustment is needed (PK Soreide)
 * Fix #787: templates should use project name as package name for source code (Ferry Huberts)
 * Fix #789: templates: add javadoc target to ant build files (Ferry Huberts)
+* Add Gradle support (Ferry Huberts)
 
 ## Fixes
 * Fix #664: release: always uses the 'Release' repo (PK Soreide)
@@ -46,4 +47,5 @@ Updated to commit: 840f557
 * The Ant headless build template files will now use the ```build.ant.properties``` file
   instead of the ```build.properties``` file.
 * The old gradle plugin was removed.
-* bndtools itself is now built with Gradle, and can no longer be built with Ant
+* Bndtools itself is now built with Gradle, and can no longer be built with Ant
+* The internal architecture for headless build plugins and version control ignores was refactored to use Declarative Services. This makes it *much* easier for add your own plugins.
