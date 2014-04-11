@@ -2,9 +2,13 @@
 
 *Note:* This page describes the unreleased development version
 
-Updated to commit: 3a367f7
+Updated to commit: 840f557
 
 ## Notes
+* Gradle is now now supported by bndtools. In fact, it's the preferred headless build solution.
+* The Ant headless build solution is deprecated and will be removed in a future release.
+
+* The ACE plugins were removed since they were deprecated by their maintainers.
 * We added JUnit 4 support for regular (non-integration) tests to the project templates. Integration tests are restricted to JUnit 3 until we find the time and inspiration to update our JUnit runner (patches welcome!). If you're creating a new project in an existing workspace (with an existing cnf) then you might want to add the JUnit and Hamcrest-Core jars to your buildrepo, or re-create your cnf.
 
 ## New
@@ -42,3 +46,4 @@ Updated to commit: 3a367f7
 * The Ant headless build template files will now use the ```build.ant.properties``` file
   instead of the ```build.properties``` file.
 * The old gradle plugin was removed.
+* bndtools itself is now built with Gradle, and can no longer be built with Ant
