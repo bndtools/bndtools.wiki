@@ -1,5 +1,7 @@
 [Changes on master](https://github.com/bndtools/bndtools/wiki/Changes-on-master)
 
+[Changes in 2.3.0](https://github.com/bndtools/bndtools/wiki/Changes-in-2.3.0)
+
 [Changes in 2.2.2](https://github.com/bndtools/bndtools/wiki/Changes-in-2.2.2)
 
 [Changes in 2.2.0](https://github.com/bndtools/bndtools/wiki/Changes-in-2.2.0)
