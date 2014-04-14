@@ -48,4 +48,4 @@ Updated to commit: 840f557
   instead of the ```build.properties``` file.
 * The old gradle plugin was removed.
 * Bndtools itself is now built with Gradle, and can no longer be built with Ant
-* The internal architecture for headless build plugins and version control ignores was refactored to use Declarative Services. This makes it *much* easier for add your own plugins.
+* The internal architecture for headless build plugins and version control ignores was refactored to use Declarative Services. This makes it *much* easier to add your own plugins.
