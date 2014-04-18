@@ -10,6 +10,26 @@ We now fully support using Gradle as the headless build tool.
 
 In fact, we like it so much that it's become the preferred solution over the Ant build, which is now deprecated and will be removed in a future release (unless someone volunteers to maintain them).
 
+The Ant build and the Gradle build live side-by-side and have no interference.
+
+**Adding The Gradle Templates To Your Existing Workspace**
+
+Create a new ```cnf``` project in a temporary workspace and recursively copy from the root of the temporary workspace into the root of your workspace:
+
+* build.gradle
+* BUILDING-GRADLE.md
+* settings.gradle
+* cnf/build.gradle.properties
+* cnf/gradle
+
+Also, in the ```.gitignore``` in the root of your workspace add:
+
+```
+/.gradle/
+/reports/
+/generated/
+```
+
 ### Project Layouts
 
 During project creation we can now also generate the default Maven layout and setup the ```bnd.bnd``` file in the corresponding way.
