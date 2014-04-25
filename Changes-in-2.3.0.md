@@ -1,6 +1,6 @@
 ## Since 2.2.2.REL
 
-Updated to commit: 2.3.0.RC1
+Updated to commit: 2.3.0.RC2
 
 ## Highlights
 
