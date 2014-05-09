@@ -1,7 +1,5 @@
 ## Since 2.2.2.REL
 
-Updated to commit: aa926b1
-
 ## Highlights
 
 ### Gradle
@@ -69,6 +67,7 @@ And we go even further: you can modify the project layout yourself and we'll gen
 * Fix #822: Quickfix on bundle version removes qualifier (PK Soreide)
 * Fix #825: JarViewer: hex view must use a fixed width font (Ferry Huberts)
 * Fix #829: Release: checking 'show all' hides panels when no bundle selected (PK Soreide)
+* Fix #832 Failed to generated .resolved file (Neil Bartlett)
 * Fixes and minor enhancements to the release functionality (PK Soreide)
 * Remove exact duplicates from RunBundles after resolution wizard finishes (Carter Smithhart)
 * Improved JUnit test case selections (Peter Kriens)
