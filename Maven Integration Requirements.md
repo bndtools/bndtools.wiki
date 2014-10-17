@@ -3,7 +3,7 @@ Note that a previous attempt done with the bnd-maven-plugin does not give the ri
 
 Ideally bndtools would be enhanced a little bit so that it works in the maven-bundle-plugin context as well. This context *is* substantially different from the traditional bndtools context in that maven is used for building, and not bnd, although the maven-bundle-plugin leverages bnd under the hood as well.
 
-Requirements:
+## Requirements:
 * Provide the bndtools editor/IDE experience for Maven developers. This should include
 ** An editor for the OSGi metadata, where package exports and import, versions and other OSG manifest headers can be edited.
 ** Error markers on the source files and packages as provided by bndtools. 
@@ -13,7 +13,7 @@ Requirements:
 
 
 
-Thoughts:
+## Thoughts:
 
 A reasonably well featured IDE should be buildable with two additions, and a lot of reuse from M2Eclipse.
 
