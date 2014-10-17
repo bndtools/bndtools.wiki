@@ -11,3 +11,12 @@ Requirements:
 * Use maven dependencies instead of bnd (cnf-based) dependencies.
 ** To ensure fidelity between IDE builds and headless Maven builds.
 
+
+
+Thoughts:
+
+A reasonably well featured IDE should be buildable with two additions, and a lot of reuse from M2Eclipse.
+
+* Integrate with the existing M2E builder - they already run a maven build, hook points are needed to collect bnd error-reporting. This should then be able to be handled by the existing bndtools error markers, and avoid us having parallel code paths for error handling.
+
+* Add a plugin pane to the M2E pom editor - this can include the pieces we know and love from the "Content" pane of the bnd.bnd editor. If we're lucky then we can reuse this whole piece by providing a BndEditModel that sits on top of a pom file.
