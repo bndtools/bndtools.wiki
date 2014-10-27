@@ -3,7 +3,7 @@
 * More accurate resolving of Run Requirements
 * Bugfixes enabling integration of [JPM repositories](http://jpm4j.org/).
 * Select workspace projects by version in `-buildpath`
-* Improved Gradle plugin.
+* Improved Gradle plugin. Requires Gradle 2.1 or later.
 * [OSGi enRoute](http://blog.osgi.org/2014/02/enroute-time.html) templates.
 * Improved build error reporting for Declarative Services components.
 * Improved views and diagnostics for Resolution results.
