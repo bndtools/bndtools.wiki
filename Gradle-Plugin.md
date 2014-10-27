@@ -29,6 +29,8 @@ buildscript {
 apply plugin: 'biz.aQute.bnd'
 ```
 
+We plan to make the bnd Gradle plugin available for use by the new [Gradle plugins DSL][14] soon.
+
 # Gradle Tasks
 
 The bnd Gradle plugin extends the standard [Gradle Java plugin][3]. It modifies some of the standard Java plugin tasks as necessary and also adds some additional tasks. Running `gradle tasks --all` in a project will provide a complete list of the tasks available within the project.
@@ -87,3 +89,4 @@ For full details on what the bnd Gradle plugin does, checkout the [source code][
 [11]: https://github.com/bndtools/bndtools/blob/master/org.bndtools.headless.build.plugin.gradle/resources/templates/unprocessed/root/gradle.properties
 [12]: https://github.com/bndtools/bndtools/blob/master/org.bndtools.headless.build.plugin.gradle/resources/templates/unprocessed/root/settings.gradle
 [13]: https://github.com/bndtools/bndtools/blob/master/org.bndtools.headless.build.plugin.gradle/resources/templates/unprocessed/root/build.gradle
+[14]: http://gradle.org/docs/current/userguide/plugins.html#sec:plugins_block
