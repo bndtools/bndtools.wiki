@@ -8,9 +8,9 @@ The bnd Gradle plugin has the Gradle plugin name `biz.aQute.bnd`.
 
 When creating the cnf project for a new workspace with bndtools, by default, the files for a gradle build will be installed the workspace. This includes the following files in the root of the workspace:
 
-* `gradle.properties` - Some initial properties to configure the Gradle build for the workspace.
-* `settings.gradle` - Initializes the projects to be included in the Gradle build for the workspace.
-* `build.gradle` - Configures the projects in the Gradle build for the workspace.
+* [`gradle.properties`][11] - Some initial properties to configure the Gradle build for the workspace.
+* [`settings.gradle`][12] - Initializes the projects to be included in the Gradle build for the workspace.
+* [`build.gradle`][13] - Configures the projects in the Gradle build for the workspace.
 
 These files can be modified to customize the overall Gradle build for the workspace. If special Gradle build behavior is needed, beyond changes to the project's `bnd.bnd` file, then you should place a `build.gradle` file in the root of the project and place your customizations in there.
 
@@ -84,3 +84,6 @@ For full details on what the bnd Gradle plugin does, checkout the [source code][
 [8]: https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/build/Workspace.java
 [9]: https://github.com/bndtools/bnd/blob/master/biz.aQute.bndlib/src/aQute/bnd/build/Project.java
 [10]: https://github.com/bndtools/bnd/blob/master/biz.aQute.bnd.gradle/src/aQute/bnd/gradle/BndPlugin.groovy
+[11]: https://github.com/bndtools/bndtools/blob/master/org.bndtools.headless.build.plugin.gradle/resources/templates/unprocessed/root/gradle.properties
+[12]: https://github.com/bndtools/bndtools/blob/master/org.bndtools.headless.build.plugin.gradle/resources/templates/unprocessed/root/settings.gradle
+[13]: https://github.com/bndtools/bndtools/blob/master/org.bndtools.headless.build.plugin.gradle/resources/templates/unprocessed/root/build.gradle
