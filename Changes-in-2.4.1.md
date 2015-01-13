@@ -1,6 +1,6 @@
 # Bndtools 2.4.1
 
-Bndtools 2.4.1 includes the following changes to 2.4.0:
+Bndtools 2.4.1 includes the following changes to [2.4.0](https://github.com/bndtools/bndtools/wiki/Changes-in-2.4.0):
 
 * [bnd#708](https://github.com/bndtools/bnd/issues/708) Package not imported when a sub-package is contained in the bundle
 * [bndtools#954](https://github.com/bndtools/bndtools/issues/954) Runfile resolver seems to be very fragile and easy to provoke into OOM errors
