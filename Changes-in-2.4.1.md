@@ -2,7 +2,6 @@
 
 Bndtools 2.4.1 includes the following changes to [2.4.0](https://github.com/bndtools/bndtools/wiki/Changes-in-2.4.0):
 
-* [bnd#708](https://github.com/bndtools/bnd/issues/708) Package not imported when a sub-package is contained in the bundle
 * [bndtools#954](https://github.com/bndtools/bndtools/issues/954) Runfile resolver seems to be very fragile and easy to provoke into OOM errors
 * [-pom instruction](http://bnd.bndtools.org/instructions/pom.html) enhancements to provide more control over the location and contents of the generated pom file
 * [bnd#746](https://github.com/bndtools/bnd/pull/746) Always setup launcher cwd as same as project base
