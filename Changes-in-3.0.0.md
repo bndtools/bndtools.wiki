@@ -8,7 +8,7 @@
 * You can add a `packages` attribute on a bundle in the `-buildpath` with a (comma separated) wildcarded expression for packages that are not exported but should not generate access warnings.
 * Non-bundle jars are fully visible, they generate no warnings
 * `cnf` will refresh if any of the `build.bnd`, `ext/*.bnd`, or included files have changed
-* Project is now rebuild when:
+* Project is now rebuilt when:
  - `cnf` was refreshed
  - Any resource in the project that is not in `generated`, `src`, `test`, `bin_test` has changed
  - Any upstream dependency has changed its `generated/buildfiles` file
