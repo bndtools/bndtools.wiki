@@ -6,7 +6,7 @@
 * F3 et al work despite having a binary reference
 * Project dependencies are now faithfully recorded in the project’s dynamic dependencies, this results in building the projects in proper bnd order.
 * You can add a `packages` attribute on a bundle in the `-buildpath` with a (comma separated) wildcarded expression for packages that are not exported but should not generate access warnings.
-* Non OSGi bundles are fully visible, they generate no warnings
+* Non-bundle jars are fully visible, they generate no warnings
 * `cnf` will refresh if any of the `build.bnd`, `ext/*.bnd`, or included files have changed
 * Project is now rebuild when:
  - `cnf` was refreshed
