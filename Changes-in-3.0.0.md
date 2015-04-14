@@ -19,7 +19,7 @@
 
 # Backwards compatibility
 
-* TBD
+* Bnd plugins now get a TypeRef for .class arguments in annotations. This might break annotation processing related plugins.
 
 # Known Issues
 
