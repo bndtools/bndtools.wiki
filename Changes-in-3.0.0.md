@@ -20,6 +20,7 @@
 # Backwards compatibility
 
 * Bnd plugins now get a TypeRef for .class arguments in annotations. This might break annotation processing related plugins.
+* `-nobundles` now consistently takes a expression. Being unset and the values empty string, `false`, `not`, `off` are evaluated as `false`; otherwise the expression is evaluated as `true`. You can start with `!` to invert the following expression.
 
 # Known Issues
 
