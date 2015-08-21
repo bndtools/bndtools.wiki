@@ -17,12 +17,17 @@
 * Builder implementation code is now split in separate classes for handling markers & errors, deltas, cnf, and general build making it a lot more easy to maintain.
 * Workspace is refreshed if you actually build classes in the `cnf` project (yes you can …) so that any bnd plugins that are built in the `cnf` project are refreshed. 
 
-# Backwards compatibility
+## Other Notable Changes
+
+* Bnd and Bndtools are now built targeting Java 7. So they require Java 7 or later to run.
+* Bndtools is now built targeting Eclipse Kepler 4.3.2. So it requires Eclipse Kepler 4.3.2 or later to run.
+
+## Backwards compatibility
 
 * Bnd plugins now get a TypeRef for .class arguments in annotations. This might break annotation processing related plugins.
 * `-nobundles` now consistently takes a expression. Being unset and the values empty string, `false`, `not`, `off` are evaluated as `false`; otherwise the expression is evaluated as `true`. You can start with `!` to invert the following expression.
 * Bnd now uses the OSGi specified `osgi.extender` name of `osgi.component` for Declarative Services. Previously, bnd used the placeholder name `osgi.ds`. So if you encounter resolution exceptions for `osgi.extender=osgi.component`, you will need to regenerate your repository indexes since they likely include capabilities for the temporary `osgi.ds` name rather than the specified `osgi.component` name.
 
-# Known Issues
+## Known Issues
 
 * On OS X Yosemite, an [Eclipse bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=446534) causes visibility issues on some dialogs. Eclipse 4.4.2 or later fixes this.
