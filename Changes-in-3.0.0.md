@@ -19,6 +19,7 @@
 
 ## Other Notable Changes
 
+* The run resolution wizard now provides possible candidates for optional dependencies. You can select one or more of these to augment your run requirements and then re-resolve. Selected options can be removed again afterwards if you don't like the new result.
 * Bnd and Bndtools are now built targeting Java 7. So they require Java 7 or later to run.
 * Bndtools is now built targeting Eclipse Kepler 4.3.2. So it requires Eclipse Kepler 4.3.2 or later to run.
 
