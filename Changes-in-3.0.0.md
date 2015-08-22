@@ -15,11 +15,15 @@
 * Error markers in `test` are not blocking the build. In `src` they are blocking by default but this can be changed in the preferences.
 * The option to include Eclipse build path dependencies is removed
 * Builder implementation code is now split in separate classes for handling markers & errors, deltas, cnf, and general build making it a lot more easy to maintain.
-* Workspace is refreshed if you actually build classes in the `cnf` project (yes you can …) so that any bnd plugins that are built in the `cnf` project are refreshed. 
+* Workspace is refreshed if you actually build classes in the `cnf` project (yes you can …) so that any bnd plugins that are built in the `cnf` project are refreshed.
+* Dependencies in `-buildpath` and/or `-runbundles` can be restricted to specific repositories. For example: `-buildpath: osgi.cmpn; version=5.0;  repo="Build*,Release"` (will match repositories named exactly "Release", or matching the pattern "Build*").
+* Wildcards are permitted in `-buildpath`, for example: `-buildpath: *; repos=Build`. This will add **every** JAR in the Build repo to the build path! The intended purpose of this feature is to enable type-level searching over repository contents in Eclipse. We recommend not using wildcards outside of the `cnf` project.
 
 ## Other Notable Changes
 
 * The run resolution wizard now provides possible candidates for optional dependencies. You can select one or more of these to augment your run requirements and then re-resolve. Selected options can be removed again afterwards if you don't like the new result.
+* The Repositories view has a new Advanced Search button, which will allow repositories to be searched for exported packages, or OSGi Services, or any other capability namespace. Note that only repositories implementing the OSGi Repository Service (OSGi Compendium R5, chapter 132) will return results.
+* The Repositories view has a Download button which will eagerly download and cache bundles from a remote repository. It can be used for individual bundles or an entire repository. The progress of the job can be tracked in the standard Eclipse Progress view. The job supports cancellation but not during the download of an individual resource, i.e. it will stop after finishing the current download.
 * Bnd and Bndtools are now built targeting Java 7. So they require Java 7 or later to run.
 * Bndtools is now built targeting Eclipse Kepler 4.3.2. So it requires Eclipse Kepler 4.3.2 or later to run.
 
