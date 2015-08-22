@@ -26,6 +26,7 @@
 
 [[images/Screen Shot 2015-08-22 at 11.54.55.png]]
 
+* The Imports/Exports view has been renamed to the Resolution view, and displays all of the capabilities and requirements of the selected bundle, not just packages.
 * The Repositories view has a Download button which will eagerly download and cache bundles from a remote repository. It can be used for individual bundles or an entire repository. The progress of the job can be tracked in the standard Eclipse Progress view. The job supports cancellation but not during the download of an individual resource, i.e. it will stop after finishing the current download.
 * Bnd and Bndtools are now built targeting Java 7. So they require Java 7 or later to run.
 * Bndtools is now built targeting Eclipse Kepler 4.3.2. So it requires Eclipse Kepler 4.3.2 or later to run.
