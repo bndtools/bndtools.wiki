@@ -22,10 +22,8 @@
 ## Other Notable Changes
 
 * The run resolution wizard now provides possible candidates for optional dependencies. You can select one or more of these to augment your run requirements and then re-resolve. Selected options can be removed again afterwards if you don't like the new result.
-* The Repositories view has a new Advanced Search button, which will allow repositories to be searched for exported packages, or OSGi Services, or any other capability namespace. Note that only repositories implementing the OSGi Repository Service (OSGi Compendium R5, chapter 132) will return results:
-
+* The Repositories view has a new Advanced Search button, which will allow repositories to be searched for exported packages, or OSGi Services, or any other capability namespace. Note that only repositories implementing the OSGi Repository Service (OSGi Compendium, chapter 132) will return results:
 [[images/Screen Shot 2015-08-22 at 11.54.55.png]]
-
 * The Imports/Exports view has been renamed to the Resolution view, and displays all of the capabilities and requirements of the selected bundle, not just packages.
 * The Repositories view has a Download button which will eagerly download and cache bundles from a remote repository. It can be used for individual bundles or an entire repository. The progress of the job can be tracked in the standard Eclipse Progress view. The job supports cancellation but not during the download of an individual resource, i.e. it will stop after finishing the current download.
 * Bnd and Bndtools are now built targeting Java 7. So they require Java 7 or later to run.
@@ -36,6 +34,7 @@
 * Bnd plugins now get a TypeRef for .class arguments in annotations. This might break annotation processing related plugins.
 * `-nobundles` now consistently takes a expression. Being unset and the values empty string, `false`, `not`, `off` are evaluated as `false`; otherwise the expression is evaluated as `true`. You can start with `!` to invert the following expression.
 * Bnd now uses the OSGi specified `osgi.extender` name of `osgi.component` for Declarative Services. Previously, bnd used the placeholder name `osgi.ds`. So if you encounter resolution exceptions for `osgi.extender=osgi.component`, you will need to regenerate your repository indexes since they likely include capabilities for the temporary `osgi.ds` name rather than the specified `osgi.component` name.
+* The Bnd annotations will be deprecated in a future release of Bnd. Please make plans to migrate to the OSGi Release 6 specified annotations which currently offer more features than the bnd annotations.
 
 ## Known Issues
 
