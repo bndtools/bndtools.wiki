@@ -34,7 +34,7 @@
 * Bnd plugins now get a TypeRef for .class arguments in annotations. This might break annotation processing related plugins.
 * `-nobundles` now consistently takes a expression. Being unset and the values empty string, `false`, `not`, `off` are evaluated as `false`; otherwise the expression is evaluated as `true`. You can start with `!` to invert the following expression.
 * Bnd now uses the OSGi specified `osgi.extender` name of `osgi.component` for Declarative Services. Previously, bnd used the placeholder name `osgi.ds`. So if you encounter resolution exceptions for `osgi.extender=osgi.component`, you will need to regenerate your repository indexes since they likely include capabilities for the temporary `osgi.ds` name rather than the specified `osgi.component` name.
-* The Bnd annotations will be deprecated in a future release of Bnd. Please make plans to migrate to the OSGi Release 6 specified annotations which currently offer more features than the bnd annotations.
+* The Bnd annotations will be deprecated in a future release of Bnd. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
 
 ## Known Issues
 
