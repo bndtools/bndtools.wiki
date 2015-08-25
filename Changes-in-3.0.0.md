@@ -19,6 +19,11 @@
 * Dependencies in `-buildpath` and/or `-runbundles` can be restricted to specific repositories. For example: `-buildpath: osgi.cmpn; version=5.0;  repo="Build*,Release"` (will match repositories named exactly "Release", or matching the pattern "Build*").
 * Wildcards are permitted in `-buildpath`, for example: `-buildpath: *; repos=Build`. This will add **every** JAR in the Build repo to the build path! The intended purpose of this feature is to enable type-level searching over repository contents in Eclipse. We recommend not using wildcards outside of the `cnf` project.
 
+## bnd-maven-plugin Changes
+* The bnd-maven-plugin can now be added to the build configuration of the parent project POM, and will be inherited by the child projects. Therefore it is possible to configure the plugin just one time on the parent.
+* Also, the plugin now inherits bnd properties and instructions from a `bnd.bnd` file that can be placed in the parent project. Settings in the `bnd.bnd` file of each module can supplement and override the settings in the parent `bnd.bnd`.
+* The `bnd.bnd` file in each project is optional. If omitted, then only settings inherited from the parent (and bnd's built-in defaults) are applied.
+
 ## Other Notable Changes
 
 * The run resolution wizard now provides possible candidates for optional dependencies. You can select one or more of these to augment your run requirements and then re-resolve. Selected options can be removed again afterwards if you don't like the new result.
