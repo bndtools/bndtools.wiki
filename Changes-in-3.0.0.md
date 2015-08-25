@@ -1,9 +1,10 @@
-# Bndtools 3.0.0
+# Bnd/Bndtools 3.0.0
 
 ## New Eclipse Incremental Builder and Classpath Container implementations
+
 * Access violations (e.g. using private, or more accurate not exported, packages) are now warnings
 * We now faithfully use the built JAR file instead of the `bin` folder with `version=latest`. `version=project` uses the `bin` folder directly. Using the built JAR means that any extra packaged code will be visible in downstream projects.
-* F3 et al work despite having a binary reference
+* F3 _et al_ work despite having a binary reference
 * Project dependencies are now faithfully recorded in the project’s dynamic dependencies, this results in building the projects in proper bnd order.
 * You can add a `packages` attribute on a bundle in the `-buildpath` with a (comma separated) wildcarded expression for packages that are not exported but should not generate access warnings.
 * Non-bundle jars are fully visible, they generate no warnings
@@ -20,9 +21,20 @@
 * Wildcards are permitted in `-buildpath`, for example: `-buildpath: *; repos=Build`. This will add **every** JAR in the Build repo to the build path! The intended purpose of this feature is to enable type-level searching over repository contents in Eclipse. We recommend not using wildcards outside of the `cnf` project.
 
 ## bnd-maven-plugin Changes
+
 * The bnd-maven-plugin can now be added to the build configuration of the parent project POM, and will be inherited by the child projects. Therefore it is possible to configure the plugin just one time on the parent.
 * Also, the plugin now inherits bnd properties and instructions from a `bnd.bnd` file that can be placed in the parent project. Settings in the `bnd.bnd` file of each module can supplement and override the settings in the parent `bnd.bnd`.
 * The `bnd.bnd` file in each project is optional. If omitted, then only settings inherited from the parent (and bnd's built-in defaults) are applied.
+* POM properties can be used in the `bnd.bnd` file. For example:
+```
+    Bundle-SymbolicName: ${project.groupId}.${project.artifactId}
+```
+
+## bnd Gradle Plugin Changes
+
+* Includes the `biz.aQute.repository` code, so this jar is not needed on the `-pluginpath` to access the repository plugins.
+* Can be used outside of a normal Bnd Workspace build environment. See <https://github.com/bndtools/bnd/wiki/Gradle-Plugin-for-non-Workspace-builds> for details.
+* `test.ignoreFailures = true` can be used to ignore test failures in the `test` task and `check.ignoreFailures = true` can be used to ignore test failures in the `check` task.
 
 ## Other Notable Changes
 
@@ -33,6 +45,7 @@
 * The Repositories view has a Download button which will eagerly download and cache bundles from a remote repository. It can be used for individual bundles or an entire repository. The progress of the job can be tracked in the standard Eclipse Progress view. The job supports cancellation but not during the download of an individual resource, i.e. it will stop after finishing the current download.
 * Bnd and Bndtools are now built targeting Java 7. So they require Java 7 or later to run.
 * Bndtools is now built targeting Eclipse Kepler 4.3.2. So it requires Eclipse Kepler 4.3.2 or later to run.
+* Multiple source folders can now be specified on the `src` property.
 
 ## Backwards compatibility
 
