@@ -33,8 +33,8 @@
 ## bnd Gradle Plugin Changes
 
 * Includes the `biz.aQute.repository` code, so this jar is not needed on the `-pluginpath` to access the repository plugins.
-* Can be used outside of a normal Bnd Workspace build environment. See <https://github.com/bndtools/bnd/wiki/Gradle-Plugin-for-non-Workspace-builds> for details.
-* `test.ignoreFailures = true` can be used to ignore test failures in the `test` task and `check.ignoreFailures = true` can be used to ignore test failures in the `check` task.
+* Can be used outside of a normal Bnd Workspace build environment. See [Gradle Plugin for non-Workspace builds](https://github.com/bndtools/bnd/wiki/Gradle-Plugin-for-non-Workspace-builds) for details.
+* In the `build.gradle` file, `test.ignoreFailures = true` can be used to ignore test failures in the `test` task and `check.ignoreFailures = true` can be used to ignore test failures in the `check` task.
 
 ## Other Notable Changes
 
