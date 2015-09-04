@@ -57,6 +57,7 @@
 ```
     -dsannotations:
 ```
+* If you compile DS components using the R6/DS 1.3 component annotations you must use Bnd 3 to generate component xml descriptors. Use of earlier Bnd versions will result in faulty configuration-pid values.
 
 ## Known Issues
 
