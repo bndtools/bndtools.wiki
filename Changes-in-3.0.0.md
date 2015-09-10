@@ -46,6 +46,63 @@
 * Bnd and Bndtools are now built targeting Java 7. So they require Java 7 or later to run.
 * Bndtools is now built targeting Eclipse Kepler 4.3.2. So it requires Eclipse Kepler 4.3.2 or later to run.
 * Multiple source folders can now be specified on the `src` property.
+* No longer analyzes the packages on the classpath, only information in manifest is used to find out package information
+* Added bnd command bnd resolve validate <index.xml> to validate that a repository file is complete
+* Extended the resource package with many functions to work easily with resources, capabilities and requirements
+* Handles SCR Release 6
+* Added knowledge about OSGi R6 Core to OSGi 
+* Build path can now handle wildcards for bsn
+* Added a -augment instruction to add capabilities and requirements to resources during bnd resolves
+* In places where a bundle returns a boolean words like not set, empty
+  string, false, not, off are interpreted as false, otherwise the
+  expression is true. As a slight addition, you can start it with ! to
+  invert the remaining part.
+* Replaced the biz.aQute.junit tester with biz.aQute.tester. The
+  difference is that the biz.aQute.tester runs as a bundle and does NOT
+  provide JUnit (and broken hamcrest) packages. The old tester can be set
+  with -tester=biz.aQute.junit.
+* Use source file SHA for baselining when a class has corresponding source in
+  OSGI-OPT/src. This ignores differences in compilers
+* ${tstamp} is now consistent for a project build
+* target attribute is removed in bindex from a DS component
+* Launcher changes to support multiple remote launchers
+* Better support for error locations on errors
+* Drop generale JAR urls on JPM repo will analyze the JAR and cerate an
+  entry (though it will of course not be on JPM itself)
+* -runpath.* adds any provided capabilities to the frameworks (as it
+  already did for packages)
+* Performance improvements
+* SearchableRepo now provides the browse URL
+* RepoIndex now supports DS > 1.2
+* Allowing embedded activators to start before the bundles are started
+  (they normally started after all bundles were started)
+* Dropping URLs to JPM from Linux failed due to mucky URLs (newlines!!)
+* No longer a warning when you import from yourself and there is no export
+  metadata (we’re building it!)
+* Additional conversions in converter; Dictionary, URI/L cleanup
+* Force the current working directory to be the project base during
+  launching
+* Version mismatch between pacakge(-)info(.java) and manifest are now not
+  taking qualifier into account 
+* Missing bundles on -runbundles are now errors
+* ${isdir} and  ${env} now return empty (false) if no value
+* Additional checks for non-existent imports or empty imports
+* -runkeep does now work
+* ${versionmask} macro to use when  {version} is used for other purposes
+* Added annotation attributes by treating manifest annotations as meta
+  annotations
+* Versionless import when having split packages where earlier
+  packages have no content
+* -runproperties is now a merged header
+* Added JSONCodec hook
+* Gradle plugin supports non-bnd builds better
+* OSGi Enterprise DS & Metatype annotations
+* -pom now accepts artifactid, groupid, where, and version properties. General better support for generating POMs
+* Added a  {stem;<string>} macro that returns the stem (before the
+  extension) of a file name
+* Added a  ${thisfile} macro that returns the name of the properties file
+  of the current processor if it exists.
+
 
 ## Backwards compatibility
 
