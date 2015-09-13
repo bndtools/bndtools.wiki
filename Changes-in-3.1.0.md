@@ -7,7 +7,7 @@ Bndtools now supports bndrun files that are disconnected from a traditional bnd 
 
     -standalone: \
         https://github.com/bndtools/bundle-hub/raw/master/index.xml.gz,\
-        file://${user.home}/.m2/repository/repository.xml
+        ${user.home}/.m2/repository/repository.xml
     -runrequires: \
         osgi.identity;filter:='(osgi.identity=org.apache.felix.gogo.command)',\
         osgi.identity;filter:='(osgi.identity=org.apache.felix.gogo.shell)'
