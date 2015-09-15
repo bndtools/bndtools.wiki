@@ -1,6 +1,6 @@
 # Bnd/Bndtools 3.1.0
 
-## Standalone Bnd Files
+## Standalone BndRun Files
 
 Bndtools now supports bndrun files that are disconnected from a traditional bnd workspace. This means you can create a bndrun file anywhere, e.g. in a plain Java or Maven project with no `cnf` folder. The bndrun must declare a `-standalone` instruction that lists repository URLs. These repositories will be used for resolving and running. For example:
 
