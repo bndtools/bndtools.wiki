@@ -118,4 +118,5 @@
 
 ## Known Issues
 
+* The new feature of the bnd-maven-plugin to support POM properties in bnd files was [broken](https://github.com/bndtools/bnd/issues/1111) just before release.
 * On OS X Yosemite, an [Eclipse bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=446534) causes visibility issues on some dialogs. Eclipse 4.4.2 or later fixes this.
