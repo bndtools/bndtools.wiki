@@ -13,12 +13,7 @@ Bndtools now supports bndrun files that are disconnected from a traditional bnd 
         osgi.identity;filter:='(osgi.identity=org.apache.felix.gogo.shell)'
     -runfw: org.apache.felix.framework; version=5
 
-## Manual Directory Indexing
-
-You can now manually generate an OSGi Repository Index from a directory:
-
-[[images/indexer-wizard.png]]
-
 ## Other Notable Changes
 
 * Bndtools is now built targeting Eclipse Luna 4.4.2. So it requires Eclipse Luna 4.4.2 or later to run.
+* Bndtools supports manually generating an OSGi Repository Index from a directory.
