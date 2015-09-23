@@ -1,0 +1,3 @@
+If you have a high resolution display -- such as a MacBook with Retina screen -- you may see some blurry scaled text in the Form controls used by Bndtools. For example:
+
+This is a general Eclipse problem with scaling on high DPI displays, and is also visible in text editor line numbers, and help panels. There is nothing we can do about it in Bndtools, sorry. Please report a bug against Eclipse, or add a comment to [this existing bug](https://bugs.eclipse.org/bugs/show_bug.cgi?id=382972).
