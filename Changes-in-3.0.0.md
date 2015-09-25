@@ -18,7 +18,7 @@
 * Builder implementation code is now split in separate classes for handling markers & errors, deltas, cnf, and general build making it a lot more easy to maintain.
 * Workspace is refreshed if you actually build classes in the `cnf` project (yes you can …) so that any bnd plugins that are built in the `cnf` project are refreshed.
 * Dependencies in `-buildpath` and/or `-runbundles` can be restricted to specific repositories. For example: `-buildpath: osgi.cmpn; version=5.0;  repo="Build*,Release"` (will match repositories named exactly "Release", or matching the pattern "Build*").
-* Wildcards are permitted in `-buildpath`, for example: `-buildpath: *; repos=Build`. This will add **every** JAR in the Build repo to the build path! The intended purpose of this feature is to enable type-level searching over repository contents in Eclipse. We recommend not using wildcards outside of the `cnf` project.
+* Wildcards are permitted in `-buildpath`, for example: `-buildpath: *; repo=Build`. This will add **every** JAR in the Build repo to the build path! The intended purpose of this feature is to enable type-level searching over repository contents in Eclipse. We recommend not using wildcards outside of the `cnf` project.
 
 ## bnd-maven-plugin Changes
 
