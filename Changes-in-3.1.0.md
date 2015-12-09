@@ -2,13 +2,13 @@
 
 ## New Maven Plugins
 
-The Bndtools 3.1 release includes a number of new maven plugins to enhance the integration of Bndtools and Maven
+The Bndtools 3.1 release includes a number of new Maven plugins to enhance the integration of Bndtools and Maven.
 
 ### bnd-indexer-maven-plugin
 
-The `bnd-indexer-maven-plugin` is a bnd based plugin that creates OSGi indexes of bundles, it creates an OSGi repository index (suitable for use in Bndtools for resolving and provisioning) from a set of maven project dependencies. 
+The `bnd-indexer-maven-plugin` is a bnd-based plugin that creates OSGi Indexes of bundles. It creates an OSGi repository index — suitable for use in Bndtools for resolving and provisioning — from a set of Maven project dependencies. 
 
-The project dependencies are referenced in the remote repositories where they are deployed (i.e. they are not republished in a single artifact as they would be when using the maven-assembly-plugin).
+The project dependencies are referenced in the remote repositories where they are deployed (i.e. they are not republished in a single artifact as they would be when using the `maven-assembly-plugin`).
 
 The output is an XML file, and a parallel gzipped version of the XML. When deployed to a remote repository these can be used to efficiently host an OSGi index.
 
@@ -16,9 +16,9 @@ The output is an XML file, and a parallel gzipped version of the XML. When deplo
 
 ### bnd-baseline-maven-plugin
 
-The `bnd-baseline-maven-plugin` is a bnd based plugin that baselines the output of a maven project against a previously released project. By default the plugin will automatically identify the previously released version to baseline against, however the plugin can be explicitly configured to baseline against any artifact in the maven repository.
+The `bnd-baseline-maven-plugin` is a bnd-based plugin that baselines the output of a Maven project against a previously released project. By default the plugin will automatically identify the previously released version to baseline against, however the plugin can be explicitly configured to baseline against any artifact in the maven repository.
 
-By enabling baselining using the `bnd-baseline-maven-plugin` you can ensure that your maven build will fail unless versions are correctly updated. This prevents developers from accidentally forgetting to update versions, and avoids situations where versions are repeatedly updated *just in case*.
+By enabling baselining using the `bnd-baseline-maven-plugin` you can ensure that your maven build will fail unless versions are correctly updated. This prevents developers from accidentally forgetting to update versions, and avoids situations where versions are repeatedly updated "just in case".
 
 ## New Bndtools Template System
 
@@ -57,6 +57,8 @@ The repository implementation is able to look up the content using the hash stri
 The default hash algorithm is SHA-256. You can specify a different algorithm by prefixing the hash string (however note that OSGi Release 5 Repository indexes always use SHA-256, so this feature is mainly for future use):
 
     -buildpath: slf4j.api; version=hash; hash=SHA-512:aa2f01e2404972a...
+
+In later versions of Bndtools we will introduce tooling to make hash dependencies easier to work with. For example, right-click on a versioned dependency like `slf4j-api; version=1.7` and lock it down to the current known hash.
 
 ## Other Notable Changes
 
