@@ -26,6 +26,8 @@ Bndtools 3.1 makes it much easier to define templates for new project and launch
 
 Previously templates could only be defined in an Eclipse plug-in, which meant figuring out how to get that plug-in installed into Eclipse using p2. Now, a template can be defined using any bundle in a repository, *or the workspace itself*. This means that you can define a template project in your workspace and immediately use it to generate additional projects from that template.
 
+[[images/template-wizard.png]]
+
 To get started building your own templates, create a new Bndtools project using the "Project Template Project". The generated template will be usable immediately, though not particularly useful. Refer to the `readme.txt` file in the new project for full details of how to customising the template.
 
 ## Standalone BndRun Files
