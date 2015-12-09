@@ -1,8 +1,8 @@
 # Bnd/Bndtools 3.1.0
 
-## New Maven Plugins
+## Bnd Maven Plugin Changes
 
-The Bndtools 3.1 release includes a number of new Maven plugins to enhance the integration of Bndtools and Maven.
+The 3.1 release includes two new Maven plugins to enhance the integration of Bnd and Maven.
 
 ### bnd-indexer-maven-plugin
 
@@ -19,6 +19,15 @@ The output is an XML file, and a parallel gzipped version of the XML. When deplo
 The `bnd-baseline-maven-plugin` is a bnd-based plugin that baselines the output of a Maven project against a previously released project. By default the plugin will automatically identify the previously released version to baseline against, however the plugin can be explicitly configured to baseline against any artifact in the maven repository.
 
 By enabling baselining using the `bnd-baseline-maven-plugin` you can ensure that your maven build will fail unless versions are correctly updated. This prevents developers from accidentally forgetting to update versions, and avoids situations where versions are repeatedly updated "just in case".
+
+### bnd-maven-plugin
+
+The `bnd-maven-plugin` is also updated to:
+* Fix a bug that prevented the use of pom properties in the bnd file.
+* Allow using of `settings` properties in the bnd file.
+* Support the bnd `-include` instruction so you can include other bnd files.
+* Sets the `project.outputdir`, `project.buildpath`, and `project.sourcepath` bnd properties which can be used in the bnd instructions.
+* Use the M2E incremental build API to allow M2E to detect which files have been changed.
 
 ## New Bndtools Template System
 
@@ -60,7 +69,7 @@ The default hash algorithm is SHA-256. You can specify a different algorithm by 
 
 In later versions of Bndtools we will introduce tooling to make hash dependencies easier to work with. For example, right-click on a versioned dependency like `slf4j-api; version=1.7` and lock it down to the current known hash.
 
-## Bnd Gradle plugin changes
+## Bnd Gradle Plugin Changes
 
 ### New Baseline task type
 
