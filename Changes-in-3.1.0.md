@@ -26,7 +26,7 @@ The `bnd-maven-plugin` is also updated to:
 * Fix a bug that prevented the use of pom properties in the bnd file.
 * Allow using of `settings` properties in the bnd file.
 * Support the bnd `-include` instruction so you can include other bnd files.
-* Sets the `project.outputdir`, `project.buildpath`, and `project.sourcepath` bnd properties which can be used in the bnd instructions.
+* Set the `project.outputdir`, `project.buildpath`, and `project.sourcepath` bnd properties which can be used in the bnd instructions.
 * Use the M2E incremental build API to allow M2E to detect which files have been changed.
 
 ## New Bndtools Template System
