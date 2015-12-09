@@ -83,3 +83,4 @@ The [`Bundle` task type](https://github.com/bndtools/bnd/wiki/Gradle-Plugin-for-
 
 * Bndtools is now built targeting Eclipse Luna 4.4.2. So it requires Eclipse Luna 4.4.2 or later to run.
 * Bndtools supports manually generating an OSGi Repository Index from a directory.
+* `biz.aQute.launcher`, `biz.aQute.junit`, and `biz.aQute.tester` are now available from Maven Central and JCenter.
