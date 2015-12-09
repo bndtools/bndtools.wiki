@@ -1,15 +1,31 @@
 # Bnd/Bndtools 3.1.0
 
+## New Maven Plugins
+
+TODO
+
+## New Bndtools Template System
+
+Bndtools 3.1 makes it much easier to define templates for new project and launch descriptors.
+
+Previously templates could only be defined in an Eclipse plug-in, which meant figuring out how to get that plug-in installed into Eclipse using p2. Now, a template can be defined using any bundle in a repository, *or the workspace itself*. This means that you can define a template project in your workspace and immediately use it to generate additional projects from that template.
+
+To get started building your own templates, create a new Bndtools project using the "Project Template Project". The generated template will be usable immediately, though not particularly useful. Refer to the `readme.txt` file in the new project for full details of how to customising the template.
+
 ## Standalone BndRun Files
 
-Bndtools now supports bndrun files that are disconnected from a traditional bnd workspace. This means you can create a bndrun file anywhere, e.g. in a plain Java or Maven project with no `cnf` folder. The bndrun must declare a `-standalone` instruction that lists repository URLs. These repositories will be used for resolving and running. For example:
+Bndtools now supports bndrun files that are disconnected from a traditional bnd workspace. This means you can create a bndrun file anywhere, e.g. in a plain Java or Maven project with no `cnf` folder.
+
+The bndrun must declare a `-standalone` instruction that lists repository URLs. These repositories will be used for resolving and running. For example:
 
     -standalone: \
         https://github.com/bndtools/bundle-hub/raw/master/index.xml.gz,\
         ${user.home}/.m2/repository/repository.xml
+ 
     -runrequires: \
         osgi.identity;filter:='(osgi.identity=org.apache.felix.gogo.command)',\
         osgi.identity;filter:='(osgi.identity=org.apache.felix.gogo.shell)'
+
     -runfw: org.apache.felix.framework; version=5
 
 ## Referencing Bundles by Content Hash
