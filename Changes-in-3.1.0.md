@@ -60,6 +60,16 @@ The default hash algorithm is SHA-256. You can specify a different algorithm by 
 
 In later versions of Bndtools we will introduce tooling to make hash dependencies easier to work with. For example, right-click on a versioned dependency like `slf4j-api; version=1.7` and lock it down to the current known hash.
 
+## Bnd Gradle plugin changes
+
+### New Baseline task type
+
+A new [`Baseline` task type](https://github.com/bndtools/bnd/wiki/Gradle-Plugin-for-non-Workspace-builds#create-a-task-of-the-baseline-type) is added for non-Workspace builds.
+
+### Bundle task type enhancements
+
+The [`Bundle` task type](https://github.com/bndtools/bnd/wiki/Gradle-Plugin-for-non-Workspace-builds#create-a-task-of-the-bundle-type) for non-Workspace builds has been enhanced. It now supports the bnd `-include` instruction so you can include other bnd files. It also sets the `project.name`, `project.outputdir`, `project.buildpath`, and `project.sourcepath` bnd properties which can be used in the bnd instructions.
+
 ## Other Notable Changes
 
 * Bndtools is now built targeting Eclipse Luna 4.4.2. So it requires Eclipse Luna 4.4.2 or later to run.
