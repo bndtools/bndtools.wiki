@@ -2,7 +2,23 @@
 
 ## New Maven Plugins
 
-TODO
+The Bndtools 3.1 release includes a number of new maven plugins to enhance the integration of Bndtools and Maven
+
+### bnd-indexer-maven-plugin
+
+The `bnd-indexer-maven-plugin` is a bnd based plugin that creates OSGi indexes of bundles, it creates an OSGi repository index (suitable for use in Bndtools for resolving and provisioning) from a set of maven project dependencies. 
+
+The project dependencies are referenced in the remote repositories where they are deployed (i.e. they are not republished in a single artifact as they would be when using the maven-assembly-plugin).
+
+The output is an XML file, and a parallel gzipped version of the XML. When deployed to a remote repository these can be used to efficiently host an OSGi index.
+
+[Documentation for the `bnd-indexer-maven-plugin` is available here](https://github.com/bndtools/bnd/blob/2cecf00a92b9406a1f14474e3b202e6f98dcc1e8/maven/bnd-indexer-maven-plugin/README.md)
+
+### bnd-baseline-maven-plugin
+
+The `bnd-baseline-maven-plugin` is a bnd based plugin that baselines the output of a maven project against a previously released project. By default the plugin will automatically identify the previously released version to baseline against, however the plugin can be explicitly configured to baseline against any artifact in the maven repository.
+
+By enabling baselining using the `bnd-baseline-maven-plugin` you can ensure that your maven build will fail unless versions are correctly updated. This prevents developers from accidentally forgetting to update versions, and avoids situations where versions are repeatedly updated *just in case*.
 
 ## New Bndtools Template System
 
