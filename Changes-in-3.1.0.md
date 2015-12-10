@@ -88,3 +88,10 @@ The [`Bundle` task type](https://github.com/bndtools/bnd/wiki/Gradle-Plugin-for-
 * Bndtools is now built targeting Eclipse Luna 4.4.2. So it requires Eclipse Luna 4.4.2 or later to run.
 * Bndtools supports manually generating an OSGi Repository Index from a directory.
 * `biz.aQute.launcher`, `biz.aQute.junit`, and `biz.aQute.tester` are now available from Maven Central and JCenter.
+* OSGi Metatype annotation processing will prefer metatype namespace v1.2.0 unless v1.3.0 is needed.
+* OSGi DS annotation processing will check that the component implementation class is compatible with the declared
+service.
+* Bnd supports new `base64`, `digest` and `uri` macros.
+* Bnd now parses bnd files directly, rather than using `java.util.Properties`. This allows bnd to report bnd file errors that otherwise went unnoticed. This includes errors like missing `\` at the end of a line when the next line starts with whitespace. So updating to bnd 3.1 may expose problems in your bnd files of which you were unaware.
+* Bnd now supports [`VerifierPlugins`](http://bnd.bndtools.org/chapters/610-plugin.html).
+* Bnd's [`-donotcopy` instruction](http://bnd.bndtools.org/instructions/donotcopy.html) is extended to also match paths in addition to names. So you can now say `-donotcopy: .*/foo/.*`.
