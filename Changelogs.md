@@ -1,6 +1,10 @@
-[Changes on master](https://github.com/bndtools/bndtools/wiki/Changes-on-master)
+[Changes in 3.1.0](https://github.com/bndtools/bndtools/wiki/Changes-in-3.1.0)
 
-[Changes in 2.4.0.M1](https://github.com/bndtools/bndtools/wiki/Changes-in-2.4.0.M1)
+[Changes in 3.0.0](https://github.com/bndtools/bndtools/wiki/Changes-in-3.0.0)
+
+[Changes in 2.4.1](https://github.com/bndtools/bndtools/wiki/Changes-in-2.4.1)
+
+[Changes in 2.4.0](https://github.com/bndtools/bndtools/wiki/Changes-in-2.4.0)
 
 [Changes in 2.3.0](https://github.com/bndtools/bndtools/wiki/Changes-in-2.3.0)
 
