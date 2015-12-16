@@ -46,7 +46,7 @@ Bndtools now supports bndrun files that are disconnected from a traditional bnd 
 The bndrun must declare a `-standalone` instruction that lists repository URLs. These repositories will be used for resolving and running. For example:
 
     -standalone: \
-        https://github.com/bndtools/bundle-hub/raw/master/index.xml.gz,\
+        https://raw.githubusercontent.com/bndtools/bundle-hub/master/index.xml.gz,\
         ${user.home}/.m2/repository/repository.xml
  
     -runrequires: \
