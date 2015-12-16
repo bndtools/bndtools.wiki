@@ -95,11 +95,13 @@ service.
 * Bnd now parses bnd files directly, rather than using `java.util.Properties`. This allows bnd to report bnd file errors that otherwise went unnoticed. This includes errors like missing `\` at the end of a line when the next line starts with whitespace. So updating to bnd 3.1 may expose problems in your bnd files of which you were unaware.
 * Bnd now supports [`VerifierPlugins`](http://bnd.bndtools.org/chapters/610-plugin.html).
 * Bnd's [`-donotcopy` instruction](http://bnd.bndtools.org/instructions/donotcopy.html) is extended to also match paths in addition to names. So you can now say `-donotcopy: .*/foo/.*`.
+* Bnd's `javac.source` and `javac.target` properties will now default to the version of Java in which bnd is running. They used to default to `1.5` always.
 
 ## Backwards compatibility
 
 * Bnd's `-donotcopy` instruction is extended to also match paths in addition to names. If your bnd file had `-donotcopy: .*foo.*bar.*`, this pattern will now match `/xxx/foo/yyy/bar/something` as well as `/xxx/foobaxbar`. Take care to examine your `-donotcopy` instructions to ensure this change does not cause problems.
 * The Bnd annotations will be deprecated in a future release of Bnd. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
+* Bnd's `javac.source` and `javac.target` properties will now default to the version of Java in which bnd is running. It is recommended you set them to a specific value for your build to avoid surprised when running with a different version of Java.
 
 ## Known Issues
 
