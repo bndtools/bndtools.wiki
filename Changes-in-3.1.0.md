@@ -101,7 +101,7 @@ service.
 
 * Bnd's `-donotcopy` instruction is extended to also match paths in addition to names. If your bnd file had `-donotcopy: .*foo.*bar.*`, this pattern will now match `/xxx/foo/yyy/bar/something` as well as `/xxx/foobaxbar`. Take care to examine your `-donotcopy` instructions to ensure this change does not cause problems.
 * The Bnd annotations will be deprecated in a future release of Bnd. Please make plans to migrate to the OSGi Release 6 specified annotations which now offer more features than the bnd annotations.
-* Bnd's `javac.source` and `javac.target` properties will now default to the version of Java in which bnd is running. It is recommended you set them to a specific value for your build to avoid surprised when running with a different version of Java.
+* Bnd's `javac.source` and `javac.target` properties will now default to the version of Java in which bnd is running. It is recommended you set them to a specific value in your build to avoid surprises when running your build with a different version of Java.
 
 ## Known Issues
 
