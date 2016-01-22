@@ -1,6 +1,6 @@
 # Bndtools 3.1.1
 
-A minor release to fix 2 annoying issues in Bndtools. Bnd is unchanged and still at the 3.0.0.REL release level.
+A minor release to fix 2 annoying issues in Bndtools. Bnd is unchanged and still at the 3.1.0.REL release level.
 
 ### Deadlock in builder
 
