@@ -1,6 +1,6 @@
 # Bndtools 3.2.0
 
-See <https://github.com/bndtools/bnd/wiki/Changes-in-3.2.0> for Bnd 3.2.0 changes.
+For Bnd 3.2.0 changes, see <https://github.com/bndtools/bnd/wiki/Changes-in-3.2.0>.
 
 ## Other Notable Changes
 
