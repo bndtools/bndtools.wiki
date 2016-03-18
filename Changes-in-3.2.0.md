@@ -14,7 +14,7 @@ Whereas the old wizard was only able to output content into the `cnf` folder, th
 
 The New Workspace wizard can be manually invoked by the user from the File -> New menu. When starting a fresh workspace, you are recommended to run this wizard first.
 
-<img src="images/workspace-wizard.png" width="580">
+<img src="images/workspace-wizard.png" width="290">
 
 If you do create a bnd project before creating the workspace, a build error will occur. However, you can use Quick Fixes to initiate the New Workspace wizard directly from that build error. To select the Quick Fix, do one of the following:
 
