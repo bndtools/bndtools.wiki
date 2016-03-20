@@ -29,7 +29,7 @@ OR
 ## Other Notable Changes
 
 * Baseline version errors are now reported on `package-info.java`, and the Quick Fix to bump the version can be applied directly from the Java editor for `package-info.java`.
-* Templates can now use the [Mustache](http://mustache.github.io/mustache.5.html) templating engine. Set the attribute `engine=mustache` in your template capability to select this engine. To get started, generate a new template project using the "Project Template Project (Mustache)". NB: to use the StringTemplate engine, set `engine=stringtemplate` (or leave this attribute undefined, since StringTemplate remains the default).
+* Templates can now use the [Mustache](http://mustache.github.io/mustache.5.html) templating engine. Set the attribute `engine=mustache` in your template capability to select this engine. To get started, generate a new template project using the "Project Template Project (Mustache)". (NB: to use StringTemplate  set `engine=stringtemplate`... or just leave this attribute undefined, since StringTemplate remains the default).
 * TBD
 
 ## Backwards compatibility
