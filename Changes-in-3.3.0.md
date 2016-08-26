@@ -8,9 +8,9 @@
 
 In the past you may have encountered cases where Bndtools would perform long tasks such as downloading dependencies on the UI thread which would lock Eclipse UI, in worst cases for minutes.  Now all Bnd tasks such as downloading are reported with progress in the Eclipse Progress view.  You may not interact with these long running tasks just like other Eclipse workspace jobs and can see progress or cancel them.  Also, other parts of the UI now report that the Workspace is still loading usually because download tasks are still running.  These messages are removed once the Workspace is fully available.
 
-## New Bnd Workspaces
+## Bnd Workspace Improvements
 
-* TBD
+Previously, creating a Bnd OSGi Workspace often left Eclipse in a state that required a combination of a `Clean...`, Eclipse restart, or manually editing files in order to clear error markers. This process has been re-worked and extensively tested to ensure a better user experience.
 
 ## Standalone support
 
