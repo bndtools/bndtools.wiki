@@ -8,7 +8,7 @@
 
 [How to Sign JARs using Bndtools](https://github.com/bndtools/bndtools/wiki/How-to-Sign-Jars-using-Bndtools)
 
-[Migration-Guide to Bndtools 2](https://github.com/bndtools/bndtools/wiki/Migration-Guide)
+[Migration Guide to Bndtools 2](https://github.com/bndtools/bndtools/wiki/Migration-Guide)
 
 [Things to be aware of](https://github.com/bndtools/bndtools/wiki/Things-to-Be-Aware-Of)
 
