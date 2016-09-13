@@ -41,7 +41,7 @@ Lastly, [some work was done](https://github.com/bndtools/bndtools/pull/1455) to 
 
 ## Backwards compatibility
 
-* TBD
+* The **Bndtools Bundle Hub** workspace template has been deprecated and will be removed in the next release of Bndtools. The [bndtools/bundle-hub](https://github.com/bndtools/bundle-hub) repository itself will remain available.
 
 ## Known Issues
 
