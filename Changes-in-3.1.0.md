@@ -105,4 +105,5 @@ service.
 
 ## Known Issues
 
-* None at this time.
+* A comment line in a `bnd` file ending in `\` is incorrectly continued onto the next line.
+
