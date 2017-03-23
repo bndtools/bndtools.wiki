@@ -2,8 +2,12 @@
 
 * For Bnd 3.4.0 changes, see <https://github.com/bndtools/bnd/wiki/Changes-in-3.4.0>.
 
-## TBD
+## Import Wizard
 
+* A new Bnd Workspace Import Wizard has been added which supports importing all Bnd workspace projects into Bndtools.  This wizard will generate correct Eclipse project metadata, such as natures and classpath settings (optionally overwriting existing metadata) based on the Bnd workspace configuration files.  This is useful for those projects that wish to not commit Eclipse project metadata to source revision control.
+
+<img src="https://i.imgbox.com/uSHPkIwy.png" width="400" align="top"/>
+<img src="https://i.imgbox.com/Q34HWE6E.png" width="400" align="top"/><br/>
 
 ## Other Notable Changes
 
