@@ -2,7 +2,13 @@
 
 * For Bnd 3.5.0 changes, see <https://github.com/bndtools/bnd/wiki/Changes-in-3.5.0>.
 
-## TBD
+## Performance
+
+Changes were made to improve performance with Eclipse workspaces having many hundreds of Bndtools project.
+
+* When importing projects, a single job is used to initialize the Bnd Classpath Containers of all the imported projects rather than creating a job per project to initialize the project's Bnd Classpath Container.
+* When initializing or updating a Bnd Classpath Container, any resource refreshing needed is done in the same thread rather than creating a job to perform the refresh operation.
+* Since the Bnd library code is not yet fully thread safe, Bndtools has a lock to control calling the Bnd library code. When many threads contend for this lock, the logic will keep retrying as long as other threads are making progress obtaining and releasing the lock.
 
 ## Backwards compatibility
 
