@@ -2,6 +2,12 @@
 
 * For Bnd 3.5.0 changes, see <https://github.com/bndtools/bnd/wiki/Changes-in-3.5.0>.
 
+## Enhancements
+
+* Support for bnd-indexer-maven-plugin in the m2e build is added, including an automatic trigger when any of the indexed workspace project artifacts change.
+* The standalone bndrun editor is changed to automatically reload the bnd model when the bnd-indexer-maven-plugin index changes.
+* Support for m2e is enhanced to add useful decorations to exported packages and files which declare OSGi components.
+
 ## Performance
 
 Changes were made to improve performance with Eclipse workspaces having many hundreds of Bndtools project.
