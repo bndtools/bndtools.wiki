@@ -10,10 +10,11 @@
 
 ## Performance
 
-Changes were made to improve performance with Eclipse workspaces having many hundreds of Bndtools project.
+Changes were made to improve performance with Eclipse workspaces having a significant number of Bndtools project.
 
+* The builder was changed so that updating a project's Bnd Classpath Container is done before the Java builder is run rather the being updated by the Bndtools builder after the Java builder is done. This avoids compiling with an incomplete Bnd Classpath Container and then requiring a rebuild after being updated.  
 * When importing projects, a single job is used to initialize the Bnd Classpath Containers of all the imported projects rather than creating a job per project to initialize the project's Bnd Classpath Container.
-* When initializing or updating a Bnd Classpath Container, any resource refreshing needed is done in the same thread rather than creating a job to perform the refresh operation.
+* When initializing or updating a Bnd Classpath Container, any resource refreshing needed is done in the same thread, if possible, rather than creating a job to perform the refresh operation.
 * Since the Bnd library code is not yet fully thread safe, Bndtools has a lock to control calling the Bnd library code. When many threads contend for this lock, the logic will keep retrying as long as other threads are making progress obtaining and releasing the lock.
 
 ## Backwards compatibility
