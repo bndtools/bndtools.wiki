@@ -1,3 +1,7 @@
+[Changes in 3.5.0](https://github.com/bndtools/bndtools/wiki/Changes-in-3.5.0)
+
+[Changes in 3.4.0](https://github.com/bndtools/bndtools/wiki/Changes-in-3.4.0)
+
 [Changes in 3.3.0](https://github.com/bndtools/bndtools/wiki/Changes-in-3.3.0)
 
 [Changes in 3.2.0](https://github.com/bndtools/bndtools/wiki/Changes-in-3.2.0)
