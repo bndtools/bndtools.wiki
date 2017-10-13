@@ -23,4 +23,4 @@ Changes were made to improve performance with Eclipse workspaces having a signif
 
 ## Known Issues
 
-* None at this time.
+* We failed to update the preferences for the templates for version 3.5. In the Eclipse Preferences, change the Bndtools Workspace Templates for `osgi/enroute.workspace` to `origin/bnd-3.5` and for `bndtools/workspace` to `origin/3.5`.
