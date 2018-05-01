@@ -5,7 +5,7 @@
 ## Enhancements
 
 * Added `bndtools.pde` plugin and feature for plugin development using Bndtools.
-* Fixed more file locking issues on Windows.
+* Fixed more file locking issues on Windows.  See https://github.com/bndtools/bndtools/issues/1682#issuecomment-332876452 for known issues with other Eclipse plugins locking files on Windows.
 * Builder will update Bnd class path container when bnd file changes.
 
 ## Backwards compatibility
