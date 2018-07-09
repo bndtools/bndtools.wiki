@@ -4,7 +4,7 @@
 
 ## Enhancements
 
-* In the classpath container, Bndtools 4.1 will now configure items from the `-testpath` as **Visible only for test sources** which is now supported by Eclipse Photon. See http://www.eclipse.org/photon/noteworthy/index.php#java-views-and-dialogs.
+* In the classpath container, Bndtools 4.1 will now configure items from the `-testpath` as **Visible only for test sources** and **Without test code** which is now supported by Eclipse Photon. See http://www.eclipse.org/photon/noteworthy/index.php#java-views-and-dialogs.
 
     So you will need to mark your test source folders as **Contains test sources**. For example,  in `.classpath`:
     ```xml
@@ -18,7 +18,7 @@
 
 ## Backwards compatibility
 
-* On Eclipse Photon or later, when using `-testpath`, you will need to mark your test source folders as **Contains test sources** so they can access the `-testpath` entries as they are now marked as **Visible only for test sources**.
+* On Eclipse Photon or later, when using `-testpath`, you will need to mark your test source folders as **Contains test sources** so they can access the `-testpath` entries as they are now marked as **Visible only for test sources** and **Without test code**.
 
 ## Known Issues
 
