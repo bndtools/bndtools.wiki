@@ -18,7 +18,7 @@
 
 ## Backwards compatibility
 
-* On Eclipse Photon or later, when using `-testpath`, you will need to mark your test source folders as **Contains test sources** so they can access the `-testpath` entries as they are now marked as **Visible only for test sources** and **Without test code**.
+* On Eclipse Photon or later, when using `-testpath`, you will need to mark your test source folders as **Contains test sources** so they can access the `-testpath` entries as they are now marked as **Visible only for test sources**.
 
 ## Known Issues
 
