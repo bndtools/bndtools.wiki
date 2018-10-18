@@ -1,4 +1,4 @@
-# Bndtools 4.0.0
+# Bndtools 4.1.0
 
 * For Bnd 4.1.0 changes, see <https://github.com/bndtools/bnd/wiki/Changes-in-4.1.0>.
 
